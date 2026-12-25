@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "timeline": {
+    "since_id": null,
+    "pagination_token": null,
+    "newest_id": null,
+    "oldest_at": null
+  },
+  "budget": {
+    "utc_day": null,
+    "used": 0,
+    "reads_left_today": null,
+    "reads_left_minute": null,
+    "observed_at": null,
+    "history": {}
+  },
+  "run": null,
+  "pending": {},
+  "accounts": {
+    "handles": {},
+    "active": null
+  },
+  "excluded_counts": {
+    "minor": 0,
+    "voyeur": 0,
+    "nonconsent": 0,
+    "phrase": 0,
+    "foreign": 0,
+    "friend": 0
+  },
+  "errors": [],
+  "stats": {
+    "runs": []
+  }
+}

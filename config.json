@@ -1,0 +1,30 @@
+{
+  "friend_feed_url": "https://raw.githubusercontent.com/zeichi126-dot/gofile-feed/main/data/gofile-feed.json",
+  "timeline": {
+    "user_id": "2136489551401242624",
+    "username": "kunmov7",
+    "max_results": 100,
+    "exclude": ["retweets"]
+  },
+  "search_query": "(url:gofile.io OR \"gofile.io/d\") -is:retweet",
+  "require_japanese": true,
+  "exclude_phrases": [],
+  "gone_keep_days": 7,
+  "max_posts": 20000,
+  "max_feed_bytes": 19500000,
+  "max_pages_per_run": 30,
+  "bootstrap_lookback_hours": 6,
+  "account_crawl": {
+    "enabled": true,
+    "query_max_chars": 1024,
+    "max_calls_per_run": 12,
+    "max_pages_per_batch": 40,
+    "start_time": "2006-03-21T00:00:00Z"
+  },
+  "budget": {
+    "daily_calls": 360,
+    "max_calls_per_round": 20,
+    "max_calls_per_run": 40,
+    "account_reserve": 200
+  }
+}
