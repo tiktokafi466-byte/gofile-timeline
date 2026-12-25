@@ -1,38 +1,51 @@
 {
  "accounts": {
   "active": null,
-  "handles": {}
+  "handles": {
+   "Segs1959": {
+    "crawled_at": "2026-12-26T02:23:41+09:00",
+    "feed_posts": 40,
+    "pages": 10,
+    "status": "done"
+   },
+   "shibaken280": {
+    "crawled_at": "2026-12-26T02:23:41+09:00",
+    "feed_posts": 5,
+    "pages": 10,
+    "status": "done"
+   }
+  }
  },
  "budget": {
   "history": {},
   "observed_at": null,
   "reads_left_minute": null,
   "reads_left_today": null,
-  "used": 4,
+  "used": 15,
   "utc_day": "2026-12-25"
  },
  "errors": [],
  "excluded_counts": {
-  "foreign": 0,
-  "friend": 0,
-  "minor": 0,
+  "foreign": 29,
+  "friend": 92,
+  "minor": 5,
   "nonconsent": 0,
   "phrase": 0,
   "voyeur": 0
  },
  "pending": {},
  "run": {
-  "account_calls": 0,
+  "account_calls": 10,
   "allowance": 40,
   "closed": true,
-  "id": "20261225T170209Z-fa0b74",
-  "new_posts": 0,
+  "id": "20261225T172300Z-61e5d0",
+  "new_posts": 46,
   "pages": 1,
-  "round": 1,
-  "started_at": "2026-12-26T02:02:09+09:00",
-  "sweep_newest_id": null,
+  "round": 11,
+  "started_at": "2026-12-26T02:23:00+09:00",
+  "sweep_newest_id": "2136499963743899888",
   "timeline_done": true,
-  "used": 1
+  "used": 11
  },
  "stats": {
   "runs": [
@@ -59,14 +72,20 @@
     "new_posts": 0,
     "started_at": "2026-12-26T02:02:09+09:00",
     "used": 1
+   },
+   {
+    "id": "20261225T172300Z-61e5d0",
+    "new_posts": 46,
+    "started_at": "2026-12-26T02:23:00+09:00",
+    "used": 11
    }
   ]
  },
  "timeline": {
-  "newest_id": null,
-  "oldest_at": null,
+  "newest_id": "2136499963743899888",
+  "oldest_at": "2026-11-18T20:32:35+09:00",
   "pagination_token": null,
-  "since_id": null
+  "since_id": "2136499963743899888"
  },
  "version": 1
 }
