@@ -23,7 +23,7 @@
   "observed_at": null,
   "reads_left_minute": null,
   "reads_left_today": null,
-  "used": 3,
+  "used": 4,
   "utc_day": "2026-12-26"
  },
  "errors": [],
@@ -40,11 +40,11 @@
   "account_calls": 0,
   "allowance": 40,
   "closed": true,
-  "id": "20261226T025113Z-da5570",
+  "id": "20261226T035633Z-d19231",
   "new_posts": 0,
   "pages": 1,
   "round": 1,
-  "started_at": "2026-12-26T11:51:13+09:00",
+  "started_at": "2026-12-26T12:56:33+09:00",
   "sweep_newest_id": "2136499963743899888",
   "timeline_done": true,
   "used": 1
@@ -139,6 +139,12 @@
     "id": "20261226T025113Z-da5570",
     "new_posts": 0,
     "started_at": "2026-12-26T11:51:13+09:00",
+    "used": 1
+   },
+   {
+    "id": "20261226T035633Z-d19231",
+    "new_posts": 0,
+    "started_at": "2026-12-26T12:56:33+09:00",
     "used": 1
    }
   ]
