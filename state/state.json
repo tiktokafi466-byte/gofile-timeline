@@ -17,12 +17,14 @@
   }
  },
  "budget": {
-  "history": {},
+  "history": {
+   "2026-12-25": 22
+  },
   "observed_at": null,
   "reads_left_minute": null,
   "reads_left_today": null,
-  "used": 22,
-  "utc_day": "2026-12-25"
+  "used": 1,
+  "utc_day": "2026-12-26"
  },
  "errors": [],
  "excluded_counts": {
@@ -38,11 +40,11 @@
   "account_calls": 0,
   "allowance": 40,
   "closed": true,
-  "id": "20261225T235352Z-08f1a9",
+  "id": "20261226T005914Z-28d456",
   "new_posts": 0,
   "pages": 1,
   "round": 1,
-  "started_at": "2026-12-26T08:53:52+09:00",
+  "started_at": "2026-12-26T09:59:14+09:00",
   "sweep_newest_id": "2136499963743899888",
   "timeline_done": true,
   "used": 1
@@ -119,6 +121,12 @@
     "id": "20261225T235352Z-08f1a9",
     "new_posts": 0,
     "started_at": "2026-12-26T08:53:52+09:00",
+    "used": 1
+   },
+   {
+    "id": "20261226T005914Z-28d456",
+    "new_posts": 0,
+    "started_at": "2026-12-26T09:59:14+09:00",
     "used": 1
    }
   ]
