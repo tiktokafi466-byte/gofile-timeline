@@ -51,8 +51,8 @@
     "jacobsun_jacob",
     "jesus_mayo98"
    ],
-   "next_token": "b26v89c19zqg8o3juzrxn8kxa1vg0440t3jhoc7scd119",
-   "pages": 2,
+   "next_token": "b26v89c19zqg8o3juzrvym61z2pvgd1p741ixqbmvpvgd",
+   "pages": 14,
    "query": "(from:B_B__T OR from:BongaNombanda OR from:CarlosAlb565 OR from:KrystalMoo79726 OR from:LavernSola34184 OR from:ManikaPancoast OR from:SamKennedy78354 OR from:SasTraDewi2 OR from:Zchexsdw9 OR from:anko1aou OR from:aoi1110y OR from:bintang36475027 OR from:brown_chri33755 OR from:fernandez_45791 OR from:flukloveyou007 OR from:hako_kon OR from:imaichi_exp OR from:jamat_e_islami3 OR from:kotado_6 OR from:l8w3m OR from:rosestephix OR from:ryohtaa OR from:saude234566789 OR from:stamatia7 OR from:the_amotinao OR from:0310Nakamura OR from:12Keeler OR from:7190kanekiti OR from:Bentiline OR from:EPijnPY2kf5a4QO OR from:MWiwlbf OR from:MaddaayTalon OR from:MichelleSa18466 OR from:PhuongArie80097 OR from:TawannaFordham OR from:_gofile OR from:anggi_belibers OR from:ayebieeber OR from:binetsu_32 OR from:edouarda1 OR from:emilyyhorgan OR from:fagerlund92 OR from:fannie46952 OR from:gleicemoraes285 OR from:hendrielohuis OR from:i_liato OR from:jacobsun_jacob OR from:jesus_mayo98) (url:gofile.io OR \"gofile.io/d\") -is:retweet",
    "start_time": "2006-03-21T00:00:00Z"
   },
@@ -73,7 +73,7 @@
     "status": "pending"
    },
    "0310Nakamura": {
-    "feed_posts": 7,
+    "feed_posts": 8,
     "pages": 0,
     "status": "active"
    },
@@ -336,7 +336,7 @@
     "status": "done"
    },
    "B_B__T": {
-    "feed_posts": 37,
+    "feed_posts": 38,
     "pages": 0,
     "status": "active"
    },
@@ -361,7 +361,7 @@
     "status": "pending"
    },
    "Bentiline": {
-    "feed_posts": 7,
+    "feed_posts": 8,
     "pages": 0,
     "status": "active"
    },
@@ -1148,7 +1148,7 @@
     "status": "pending"
    },
    "MichelleSa18466": {
-    "feed_posts": 7,
+    "feed_posts": 8,
     "pages": 0,
     "status": "active"
    },
@@ -1691,7 +1691,7 @@
     "status": "pending"
    },
    "anggi_belibers": {
-    "feed_posts": 7,
+    "feed_posts": 9,
     "pages": 0,
     "status": "active"
    },
@@ -1722,7 +1722,7 @@
     "status": "done"
    },
    "anko1aou": {
-    "feed_posts": 8,
+    "feed_posts": 9,
     "pages": 0,
     "status": "active"
    },
@@ -1732,7 +1732,7 @@
     "status": "pending"
    },
    "aoi1110y": {
-    "feed_posts": 8,
+    "feed_posts": 11,
     "pages": 0,
     "status": "active"
    },
@@ -2132,7 +2132,7 @@
     "status": "pending"
    },
    "edouarda1": {
-    "feed_posts": 7,
+    "feed_posts": 8,
     "pages": 0,
     "status": "active"
    },
@@ -2282,7 +2282,7 @@
     "status": "pending"
    },
    "fernandez_45791": {
-    "feed_posts": 8,
+    "feed_posts": 10,
     "pages": 0,
     "status": "active"
    },
@@ -2603,7 +2603,7 @@
     "status": "pending"
    },
    "imaichi_exp": {
-    "feed_posts": 8,
+    "feed_posts": 9,
     "pages": 0,
     "status": "active"
    },
@@ -3001,7 +3001,7 @@
     "status": "done"
    },
    "l8w3m": {
-    "feed_posts": 8,
+    "feed_posts": 10,
     "pages": 0,
     "status": "active"
    },
@@ -3807,7 +3807,7 @@
     "status": "pending"
    },
    "saude234566789": {
-    "feed_posts": 8,
+    "feed_posts": 10,
     "pages": 0,
     "status": "active"
    },
@@ -4337,14 +4337,14 @@
   "observed_at": null,
   "reads_left_minute": null,
   "reads_left_today": null,
-  "used": 60,
+  "used": 78,
   "utc_day": "2026-12-27"
  },
  "errors": [],
  "excluded_counts": {
   "foreign": 66,
   "friend": 92,
-  "minor": 22,
+  "minor": 23,
   "nonconsent": 0,
   "phrase": 0,
   "voyeur": 3
@@ -4368,14 +4368,15 @@
   "by_source": {
    "account": {
     "actions": {
-     "feed": 86,
-     "merged": 7,
-     "no-gofile": 9,
+     "excluded": 1,
+     "feed": 108,
+     "merged": 6,
+     "no-gofile": 13,
      "seen": 2
     },
     "calls": 12,
-    "fetched": 104,
-    "new": 3
+    "fetched": 130,
+    "new": 22
    },
    "latest": {
     "actions": {},
@@ -4400,13 +4401,13 @@
    }
   },
   "closed": true,
-  "id": "20261227T105537Z-a52785",
+  "id": "20261227T105727Z-45a9d1",
   "latest_done": true,
   "latest_pages": 1,
-  "new_posts": 3,
+  "new_posts": 22,
   "pages": 1,
   "round": 16,
-  "started_at": "2026-12-27T19:55:37+09:00",
+  "started_at": "2026-12-27T19:57:27+09:00",
   "sweep_newest_id": "2137070976135234010",
   "timeline_done": true,
   "top_done": true,
@@ -4685,6 +4686,47 @@
     "id": "20261227T105537Z-a52785",
     "new_posts": 3,
     "started_at": "2026-12-27T19:55:37+09:00",
+    "used": 18
+   },
+   {
+    "by_source": {
+     "account": {
+      "actions": {
+       "excluded": 1,
+       "feed": 108,
+       "merged": 6,
+       "no-gofile": 13,
+       "seen": 2
+      },
+      "calls": 12,
+      "fetched": 130,
+      "new": 22
+     },
+     "latest": {
+      "actions": {},
+      "calls": 1,
+      "fetched": 0,
+      "new": 0
+     },
+     "timeline": {
+      "actions": {},
+      "calls": 1,
+      "fetched": 0,
+      "new": 0
+     },
+     "top": {
+      "actions": {
+       "feed": 6,
+       "seen": 26
+      },
+      "calls": 4,
+      "fetched": 32,
+      "new": 0
+     }
+    },
+    "id": "20261227T105727Z-45a9d1",
+    "new_posts": 22,
+    "started_at": "2026-12-27T19:57:27+09:00",
     "used": 18
    }
   ]
