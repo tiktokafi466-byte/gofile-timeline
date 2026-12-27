@@ -2,70 +2,70 @@
  "accounts": {
   "active": {
    "handles": [
-    "B_B__T",
-    "BongaNombanda",
-    "CarlosAlb565",
-    "KrystalMoo79726",
-    "LavernSola34184",
-    "ManikaPancoast",
-    "SamKennedy78354",
-    "SasTraDewi2",
-    "Zchexsdw9",
-    "anko1aou",
-    "aoi1110y",
-    "bintang36475027",
-    "brown_chri33755",
-    "fernandez_45791",
-    "flukloveyou007",
-    "hako_kon",
-    "imaichi_exp",
-    "jamat_e_islami3",
-    "kotado_6",
-    "l8w3m",
-    "rosestephix",
-    "ryohtaa",
-    "saude234566789",
-    "stamatia7",
-    "the_amotinao",
-    "0310Nakamura",
-    "12Keeler",
-    "7190kanekiti",
-    "Bentiline",
-    "EPijnPY2kf5a4QO",
-    "MWiwlbf",
-    "MaddaayTalon",
-    "MichelleSa18466",
-    "PhuongArie80097",
-    "TawannaFordham",
-    "_gofile",
-    "anggi_belibers",
-    "ayebieeber",
-    "binetsu_32",
-    "edouarda1",
-    "emilyyhorgan",
-    "fagerlund92",
-    "fannie46952",
-    "gleicemoraes285",
-    "hendrielohuis",
-    "i_liato",
-    "jacobsun_jacob",
-    "jesus_mayo98"
+    "kyler671462",
+    "lanie29785",
+    "montxan",
+    "rknk1145",
+    "sankevinto",
+    "sevartomka",
+    "stephaniesnrvq",
+    "verasimas",
+    "wallmelissa",
+    "wxvq2a",
+    "yakataofhiroshi",
+    "ytgroupchatsz",
+    "00000000abct",
+    "0109_yamari",
+    "0701Ayaha",
+    "212Pasco",
+    "32315758Douglas",
+    "Banbu0630",
+    "BjmJKT48",
+    "Cristianhg5",
+    "DedeMerleysha",
+    "Dina2015Dr",
+    "DolumiTracy",
+    "GinaJ43",
+    "JbX335j5WEo27x",
+    "Karin_Bouwens",
+    "PhilipvanG",
+    "SLuniewska",
+    "SudenazCoskun7",
+    "Victor_ESM",
+    "anikokuty",
+    "anilbakancong",
+    "ashlea_123_5011",
+    "bonbon0625t",
+    "elianabelem25",
+    "exts81",
+    "fsdeshophia",
+    "galeriabesada",
+    "geraldogabrie13",
+    "gono_kotkat_165",
+    "hhhifds",
+    "jimenasanders",
+    "lin22142000",
+    "luisalfonzi",
+    "nhsteenward",
+    "rjkmZwnp2nFFtJM",
+    "sabeswari1",
+    "seiyokuno_mazin"
    ],
-   "next_token": "b26v89c19zqg8o3juzrvym61z2pvgd1p741ixqbmvpvgd",
-   "pages": 14,
-   "query": "(from:B_B__T OR from:BongaNombanda OR from:CarlosAlb565 OR from:KrystalMoo79726 OR from:LavernSola34184 OR from:ManikaPancoast OR from:SamKennedy78354 OR from:SasTraDewi2 OR from:Zchexsdw9 OR from:anko1aou OR from:aoi1110y OR from:bintang36475027 OR from:brown_chri33755 OR from:fernandez_45791 OR from:flukloveyou007 OR from:hako_kon OR from:imaichi_exp OR from:jamat_e_islami3 OR from:kotado_6 OR from:l8w3m OR from:rosestephix OR from:ryohtaa OR from:saude234566789 OR from:stamatia7 OR from:the_amotinao OR from:0310Nakamura OR from:12Keeler OR from:7190kanekiti OR from:Bentiline OR from:EPijnPY2kf5a4QO OR from:MWiwlbf OR from:MaddaayTalon OR from:MichelleSa18466 OR from:PhuongArie80097 OR from:TawannaFordham OR from:_gofile OR from:anggi_belibers OR from:ayebieeber OR from:binetsu_32 OR from:edouarda1 OR from:emilyyhorgan OR from:fagerlund92 OR from:fannie46952 OR from:gleicemoraes285 OR from:hendrielohuis OR from:i_liato OR from:jacobsun_jacob OR from:jesus_mayo98) (url:gofile.io OR \"gofile.io/d\") -is:retweet",
+   "next_token": "b26v89c19zqg8o3juzrxn26gdr5zduf37w8pqheh197y5",
+   "pages": 3,
+   "query": "(from:kyler671462 OR from:lanie29785 OR from:montxan OR from:rknk1145 OR from:sankevinto OR from:sevartomka OR from:stephaniesnrvq OR from:verasimas OR from:wallmelissa OR from:wxvq2a OR from:yakataofhiroshi OR from:ytgroupchatsz OR from:00000000abct OR from:0109_yamari OR from:0701Ayaha OR from:212Pasco OR from:32315758Douglas OR from:Banbu0630 OR from:BjmJKT48 OR from:Cristianhg5 OR from:DedeMerleysha OR from:Dina2015Dr OR from:DolumiTracy OR from:GinaJ43 OR from:JbX335j5WEo27x OR from:Karin_Bouwens OR from:PhilipvanG OR from:SLuniewska OR from:SudenazCoskun7 OR from:Victor_ESM OR from:anikokuty OR from:anilbakancong OR from:ashlea_123_5011 OR from:bonbon0625t OR from:elianabelem25 OR from:exts81 OR from:fsdeshophia OR from:galeriabesada OR from:geraldogabrie13 OR from:gono_kotkat_165 OR from:hhhifds OR from:jimenasanders OR from:lin22142000 OR from:luisalfonzi OR from:nhsteenward OR from:rjkmZwnp2nFFtJM OR from:sabeswari1 OR from:seiyokuno_mazin) (url:gofile.io OR \"gofile.io/d\") -is:retweet",
    "start_time": "2006-03-21T00:00:00Z"
   },
   "handles": {
    "00000000abct": {
     "feed_posts": 6,
     "pages": 0,
-    "status": "pending"
+    "status": "active"
    },
    "0109_yamari": {
     "feed_posts": 6,
     "pages": 0,
-    "status": "pending"
+    "status": "active"
    },
    "0220Tatsuki": {
     "feed_posts": 4,
@@ -73,9 +73,10 @@
     "status": "pending"
    },
    "0310Nakamura": {
+    "crawled_at": "2026-12-27T20:58:40+09:00",
     "feed_posts": 8,
-    "pages": 0,
-    "status": "active"
+    "pages": 23,
+    "status": "done"
    },
    "0528minion": {
     "feed_posts": 4,
@@ -85,7 +86,7 @@
    "0701Ayaha": {
     "feed_posts": 6,
     "pages": 0,
-    "status": "pending"
+    "status": "active"
    },
    "0926_taka": {
     "feed_posts": 4,
@@ -108,9 +109,10 @@
     "status": "pending"
    },
    "12Keeler": {
+    "crawled_at": "2026-12-27T20:58:40+09:00",
     "feed_posts": 7,
-    "pages": 0,
-    "status": "active"
+    "pages": 23,
+    "status": "done"
    },
    "1GRTPAPA": {
     "feed_posts": 2,
@@ -135,7 +137,7 @@
    "212Pasco": {
     "feed_posts": 6,
     "pages": 0,
-    "status": "pending"
+    "status": "active"
    },
    "24kilx": {
     "feed_posts": 2,
@@ -155,7 +157,7 @@
    "32315758Douglas": {
     "feed_posts": 6,
     "pages": 0,
-    "status": "pending"
+    "status": "active"
    },
    "3rnin1": {
     "feed_posts": 2,
@@ -183,9 +185,10 @@
     "status": "pending"
    },
    "7190kanekiti": {
+    "crawled_at": "2026-12-27T20:58:40+09:00",
     "feed_posts": 7,
-    "pages": 0,
-    "status": "active"
+    "pages": 23,
+    "status": "done"
    },
    "79i8qx": {
     "feed_posts": 1,
@@ -336,9 +339,10 @@
     "status": "done"
    },
    "B_B__T": {
+    "crawled_at": "2026-12-27T20:58:40+09:00",
     "feed_posts": 38,
-    "pages": 0,
-    "status": "active"
+    "pages": 23,
+    "status": "done"
    },
    "Bagaceira12354": {
     "feed_posts": 3,
@@ -353,7 +357,7 @@
    "Banbu0630": {
     "feed_posts": 6,
     "pages": 0,
-    "status": "pending"
+    "status": "active"
    },
    "BarryDorothy11": {
     "feed_posts": 1,
@@ -361,9 +365,10 @@
     "status": "pending"
    },
    "Bentiline": {
+    "crawled_at": "2026-12-27T20:58:40+09:00",
     "feed_posts": 8,
-    "pages": 0,
-    "status": "active"
+    "pages": 23,
+    "status": "done"
    },
    "BerengereMorael": {
     "feed_posts": 1,
@@ -378,7 +383,7 @@
    "BjmJKT48": {
     "feed_posts": 6,
     "pages": 0,
-    "status": "pending"
+    "status": "active"
    },
    "BledarMurajqm": {
     "feed_posts": 1,
@@ -391,9 +396,10 @@
     "status": "pending"
    },
    "BongaNombanda": {
+    "crawled_at": "2026-12-27T20:58:40+09:00",
     "feed_posts": 8,
-    "pages": 0,
-    "status": "active"
+    "pages": 23,
+    "status": "done"
    },
    "Busalatsa": {
     "feed_posts": 1,
@@ -421,9 +427,10 @@
     "status": "pending"
    },
    "CarlosAlb565": {
+    "crawled_at": "2026-12-27T20:58:40+09:00",
     "feed_posts": 8,
-    "pages": 0,
-    "status": "active"
+    "pages": 23,
+    "status": "done"
    },
    "CarolinaModdk": {
     "feed_posts": 1,
@@ -453,7 +460,7 @@
    "Cristianhg5": {
     "feed_posts": 6,
     "pages": 0,
-    "status": "pending"
+    "status": "active"
    },
    "DahvieVanityRP": {
     "feed_posts": 5,
@@ -494,7 +501,7 @@
    "DedeMerleysha": {
     "feed_posts": 6,
     "pages": 0,
-    "status": "pending"
+    "status": "active"
    },
    "Delf_KZB": {
     "feed_posts": 2,
@@ -524,7 +531,7 @@
    "Dina2015Dr": {
     "feed_posts": 6,
     "pages": 0,
-    "status": "pending"
+    "status": "active"
    },
    "DisKubotaLtda": {
     "feed_posts": 2,
@@ -549,7 +556,7 @@
    "DolumiTracy": {
     "feed_posts": 6,
     "pages": 0,
-    "status": "pending"
+    "status": "active"
    },
    "DrMonmon259": {
     "feed_posts": 1,
@@ -567,9 +574,10 @@
     "status": "pending"
    },
    "EPijnPY2kf5a4QO": {
+    "crawled_at": "2026-12-27T20:58:40+09:00",
     "feed_posts": 7,
-    "pages": 0,
-    "status": "active"
+    "pages": 23,
+    "status": "done"
    },
    "EenhoornWeetje": {
     "feed_posts": 5,
@@ -658,7 +666,7 @@
     "status": "pending"
    },
    "FraLongchamp": {
-    "feed_posts": 3,
+    "feed_posts": 4,
     "pages": 0,
     "status": "pending"
    },
@@ -678,7 +686,7 @@
     "status": "pending"
    },
    "GDavman": {
-    "feed_posts": 2,
+    "feed_posts": 3,
     "pages": 0,
     "status": "pending"
    },
@@ -728,9 +736,9 @@
     "status": "pending"
    },
    "GinaJ43": {
-    "feed_posts": 5,
+    "feed_posts": 6,
     "pages": 0,
-    "status": "pending"
+    "status": "active"
    },
    "Gogate87": {
     "feed_posts": 2,
@@ -785,12 +793,12 @@
    },
    "IQusdn": {
     "crawled_at": "2026-12-27T19:56:00+09:00",
-    "feed_posts": 88,
+    "feed_posts": 93,
     "pages": 25,
     "status": "done"
    },
    "Iceiwsv": {
-    "feed_posts": 1,
+    "feed_posts": 2,
     "pages": 0,
     "status": "pending"
    },
@@ -854,7 +862,7 @@
    "JbX335j5WEo27x": {
     "feed_posts": 6,
     "pages": 0,
-    "status": "pending"
+    "status": "active"
    },
    "JerrysSenat": {
     "crawled_at": "2026-12-27T19:56:00+09:00",
@@ -950,7 +958,7 @@
    "Karin_Bouwens": {
     "feed_posts": 6,
     "pages": 0,
-    "status": "pending"
+    "status": "active"
    },
    "KathrynA29660": {
     "feed_posts": 1,
@@ -978,7 +986,7 @@
     "status": "pending"
    },
    "Kee2y0urH3ART": {
-    "feed_posts": 1,
+    "feed_posts": 3,
     "pages": 0,
     "status": "pending"
    },
@@ -1025,9 +1033,10 @@
     "status": "done"
    },
    "KrystalMoo79726": {
+    "crawled_at": "2026-12-27T20:58:40+09:00",
     "feed_posts": 8,
-    "pages": 0,
-    "status": "active"
+    "pages": 23,
+    "status": "done"
    },
    "KvasztaG": {
     "feed_posts": 5,
@@ -1050,9 +1059,10 @@
     "status": "pending"
    },
    "LavernSola34184": {
+    "crawled_at": "2026-12-27T20:58:40+09:00",
     "feed_posts": 8,
-    "pages": 0,
-    "status": "active"
+    "pages": 23,
+    "status": "done"
    },
    "LesliAlexa28047": {
     "feed_posts": 1,
@@ -1084,20 +1094,27 @@
     "pages": 0,
     "status": "pending"
    },
+   "MIAPOSS": {
+    "feed_posts": 1,
+    "pages": 0,
+    "status": "pending"
+   },
    "MMessina9": {
     "feed_posts": 2,
     "pages": 0,
     "status": "pending"
    },
    "MWiwlbf": {
+    "crawled_at": "2026-12-27T20:58:40+09:00",
     "feed_posts": 7,
-    "pages": 0,
-    "status": "active"
+    "pages": 23,
+    "status": "done"
    },
    "MaddaayTalon": {
-    "feed_posts": 7,
-    "pages": 0,
-    "status": "active"
+    "crawled_at": "2026-12-27T20:58:40+09:00",
+    "feed_posts": 10,
+    "pages": 23,
+    "status": "done"
    },
    "Major1960Ztrk": {
     "feed_posts": 2,
@@ -1105,9 +1122,10 @@
     "status": "pending"
    },
    "ManikaPancoast": {
+    "crawled_at": "2026-12-27T20:58:40+09:00",
     "feed_posts": 8,
-    "pages": 0,
-    "status": "active"
+    "pages": 23,
+    "status": "done"
    },
    "MargeneSheekey": {
     "crawled_at": "2026-12-27T19:56:00+09:00",
@@ -1148,9 +1166,10 @@
     "status": "pending"
    },
    "MichelleSa18466": {
-    "feed_posts": 8,
-    "pages": 0,
-    "status": "active"
+    "crawled_at": "2026-12-27T20:58:40+09:00",
+    "feed_posts": 9,
+    "pages": 23,
+    "status": "done"
    },
    "MikaShimizfpt": {
     "feed_posts": 1,
@@ -1286,16 +1305,17 @@
    "PhilipvanG": {
     "feed_posts": 6,
     "pages": 0,
-    "status": "pending"
+    "status": "active"
    },
    "PhuongArie80097": {
+    "crawled_at": "2026-12-27T20:58:40+09:00",
     "feed_posts": 7,
-    "pages": 0,
-    "status": "active"
+    "pages": 23,
+    "status": "done"
    },
    "PorterTami25695": {
     "crawled_at": "2026-12-27T19:56:00+09:00",
-    "feed_posts": 12,
+    "feed_posts": 13,
     "pages": 25,
     "status": "done"
    },
@@ -1373,7 +1393,7 @@
    "SLuniewska": {
     "feed_posts": 6,
     "pages": 0,
-    "status": "pending"
+    "status": "active"
    },
    "SalenaYang32998": {
     "feed_posts": 1,
@@ -1386,9 +1406,10 @@
     "status": "pending"
    },
    "SamKennedy78354": {
+    "crawled_at": "2026-12-27T20:58:40+09:00",
     "feed_posts": 8,
-    "pages": 0,
-    "status": "active"
+    "pages": 23,
+    "status": "done"
    },
    "Sandro26sousa": {
     "feed_posts": 4,
@@ -1396,9 +1417,10 @@
     "status": "pending"
    },
    "SasTraDewi2": {
+    "crawled_at": "2026-12-27T20:58:40+09:00",
     "feed_posts": 8,
-    "pages": 0,
-    "status": "active"
+    "pages": 23,
+    "status": "done"
    },
    "Segs1959": {
     "crawled_at": "2026-12-26T02:23:41+09:00",
@@ -1444,7 +1466,7 @@
    "SudenazCoskun7": {
     "feed_posts": 6,
     "pages": 0,
-    "status": "pending"
+    "status": "active"
    },
    "Sweetkanii": {
     "feed_posts": 5,
@@ -1462,9 +1484,10 @@
     "status": "pending"
    },
    "TawannaFordham": {
+    "crawled_at": "2026-12-27T20:58:40+09:00",
     "feed_posts": 7,
-    "pages": 0,
-    "status": "active"
+    "pages": 23,
+    "status": "done"
    },
    "Tawarkanemack": {
     "feed_posts": 1,
@@ -1502,7 +1525,7 @@
     "status": "pending"
    },
    "Treazpass": {
-    "feed_posts": 2,
+    "feed_posts": 3,
     "pages": 0,
     "status": "pending"
    },
@@ -1530,7 +1553,7 @@
    "Victor_ESM": {
     "feed_posts": 6,
     "pages": 0,
-    "status": "pending"
+    "status": "active"
    },
    "Videomnia1": {
     "feed_posts": 2,
@@ -1578,9 +1601,10 @@
     "status": "pending"
    },
    "Zchexsdw9": {
+    "crawled_at": "2026-12-27T20:58:40+09:00",
     "feed_posts": 8,
-    "pages": 0,
-    "status": "active"
+    "pages": 23,
+    "status": "done"
    },
    "__gofile": {
     "feed_posts": 4,
@@ -1588,9 +1612,10 @@
     "status": "pending"
    },
    "_gofile": {
+    "crawled_at": "2026-12-27T20:58:40+09:00",
     "feed_posts": 7,
-    "pages": 0,
-    "status": "active"
+    "pages": 23,
+    "status": "done"
    },
    "_monicalopez_s": {
     "feed_posts": 1,
@@ -1691,9 +1716,10 @@
     "status": "pending"
    },
    "anggi_belibers": {
-    "feed_posts": 9,
-    "pages": 0,
-    "status": "active"
+    "crawled_at": "2026-12-27T20:58:40+09:00",
+    "feed_posts": 11,
+    "pages": 23,
+    "status": "done"
    },
    "anggiputrioyds": {
     "feed_posts": 2,
@@ -1703,12 +1729,12 @@
    "anikokuty": {
     "feed_posts": 6,
     "pages": 0,
-    "status": "pending"
+    "status": "active"
    },
    "anilbakancong": {
     "feed_posts": 6,
     "pages": 0,
-    "status": "pending"
+    "status": "active"
    },
    "anisaptakam": {
     "feed_posts": 1,
@@ -1722,9 +1748,10 @@
     "status": "done"
    },
    "anko1aou": {
-    "feed_posts": 9,
-    "pages": 0,
-    "status": "active"
+    "crawled_at": "2026-12-27T20:58:40+09:00",
+    "feed_posts": 11,
+    "pages": 23,
+    "status": "done"
    },
    "anna_roger36189": {
     "feed_posts": 2,
@@ -1732,9 +1759,10 @@
     "status": "pending"
    },
    "aoi1110y": {
-    "feed_posts": 11,
-    "pages": 0,
-    "status": "active"
+    "crawled_at": "2026-12-27T20:58:40+09:00",
+    "feed_posts": 12,
+    "pages": 23,
+    "status": "done"
    },
    "apricotblushcos": {
     "feed_posts": 1,
@@ -1765,7 +1793,7 @@
    "ashlea_123_5011": {
     "feed_posts": 6,
     "pages": 0,
-    "status": "pending"
+    "status": "active"
    },
    "auciminaa": {
     "feed_posts": 2,
@@ -1788,9 +1816,10 @@
     "status": "pending"
    },
    "ayebieeber": {
-    "feed_posts": 7,
-    "pages": 0,
-    "status": "active"
+    "crawled_at": "2026-12-27T20:58:40+09:00",
+    "feed_posts": 10,
+    "pages": 23,
+    "status": "done"
    },
    "b27udc": {
     "feed_posts": 2,
@@ -1840,14 +1869,16 @@
     "status": "pending"
    },
    "binetsu_32": {
+    "crawled_at": "2026-12-27T20:58:40+09:00",
     "feed_posts": 7,
-    "pages": 0,
-    "status": "active"
+    "pages": 23,
+    "status": "done"
    },
    "bintang36475027": {
+    "crawled_at": "2026-12-27T20:58:40+09:00",
     "feed_posts": 8,
-    "pages": 0,
-    "status": "active"
+    "pages": 23,
+    "status": "done"
    },
    "bixoqarapu": {
     "feed_posts": 1,
@@ -1857,7 +1888,7 @@
    "bonbon0625t": {
     "feed_posts": 6,
     "pages": 0,
-    "status": "pending"
+    "status": "active"
    },
    "boozv8": {
     "feed_posts": 1,
@@ -1865,9 +1896,10 @@
     "status": "pending"
    },
    "brown_chri33755": {
+    "crawled_at": "2026-12-27T20:58:40+09:00",
     "feed_posts": 8,
-    "pages": 0,
-    "status": "active"
+    "pages": 23,
+    "status": "done"
    },
    "btluqe": {
     "feed_posts": 2,
@@ -1910,6 +1942,11 @@
     "status": "pending"
    },
    "caprice_chatte": {
+    "feed_posts": 1,
+    "pages": 0,
+    "status": "pending"
+   },
+   "carabias_jose": {
     "feed_posts": 1,
     "pages": 0,
     "status": "pending"
@@ -1977,7 +2014,7 @@
     "status": "pending"
    },
    "chiazordani007": {
-    "feed_posts": 2,
+    "feed_posts": 3,
     "pages": 0,
     "status": "pending"
    },
@@ -2132,9 +2169,10 @@
     "status": "pending"
    },
    "edouarda1": {
+    "crawled_at": "2026-12-27T20:58:40+09:00",
     "feed_posts": 8,
-    "pages": 0,
-    "status": "active"
+    "pages": 23,
+    "status": "done"
    },
    "edwardvtit937": {
     "feed_posts": 1,
@@ -2159,7 +2197,7 @@
    "elianabelem25": {
     "feed_posts": 6,
     "pages": 0,
-    "status": "pending"
+    "status": "active"
    },
    "elikanoormets": {
     "feed_posts": 4,
@@ -2187,9 +2225,10 @@
     "status": "pending"
    },
    "emilyyhorgan": {
-    "feed_posts": 7,
-    "pages": 0,
-    "status": "active"
+    "crawled_at": "2026-12-27T20:58:40+09:00",
+    "feed_posts": 11,
+    "pages": 23,
+    "status": "done"
    },
    "esmeperez21": {
     "feed_posts": 3,
@@ -2214,7 +2253,7 @@
    "exts81": {
     "feed_posts": 6,
     "pages": 0,
-    "status": "pending"
+    "status": "active"
    },
    "extyoko1025": {
     "feed_posts": 1,
@@ -2247,9 +2286,10 @@
     "status": "pending"
    },
    "fagerlund92": {
+    "crawled_at": "2026-12-27T20:58:40+09:00",
     "feed_posts": 7,
-    "pages": 0,
-    "status": "active"
+    "pages": 23,
+    "status": "done"
    },
    "fahgakou": {
     "feed_posts": 1,
@@ -2257,9 +2297,10 @@
     "status": "pending"
    },
    "fannie46952": {
+    "crawled_at": "2026-12-27T20:58:40+09:00",
     "feed_posts": 7,
-    "pages": 0,
-    "status": "active"
+    "pages": 23,
+    "status": "done"
    },
    "fansammbookaa": {
     "feed_posts": 3,
@@ -2282,9 +2323,10 @@
     "status": "pending"
    },
    "fernandez_45791": {
+    "crawled_at": "2026-12-27T20:58:40+09:00",
     "feed_posts": 10,
-    "pages": 0,
-    "status": "active"
+    "pages": 23,
+    "status": "done"
    },
    "firdaningsiih": {
     "feed_posts": 1,
@@ -2298,12 +2340,13 @@
     "status": "done"
    },
    "flukloveyou007": {
+    "crawled_at": "2026-12-27T20:58:40+09:00",
     "feed_posts": 8,
-    "pages": 0,
-    "status": "active"
+    "pages": 23,
+    "status": "done"
    },
    "fmerveille": {
-    "feed_posts": 1,
+    "feed_posts": 2,
     "pages": 0,
     "status": "pending"
    },
@@ -2332,7 +2375,7 @@
    "fsdeshophia": {
     "feed_posts": 6,
     "pages": 0,
-    "status": "pending"
+    "status": "active"
    },
    "fselimd98": {
     "feed_posts": 4,
@@ -2376,12 +2419,12 @@
     "status": "pending"
    },
    "galeriabesada": {
-    "feed_posts": 6,
+    "feed_posts": 7,
     "pages": 0,
-    "status": "pending"
+    "status": "active"
    },
    "gaming37t": {
-    "feed_posts": 1,
+    "feed_posts": 2,
     "pages": 0,
     "status": "pending"
    },
@@ -2413,7 +2456,7 @@
    "geraldogabrie13": {
     "feed_posts": 6,
     "pages": 0,
-    "status": "pending"
+    "status": "active"
    },
    "ghostlybasher17": {
     "feed_posts": 2,
@@ -2426,9 +2469,10 @@
     "status": "pending"
    },
    "gleicemoraes285": {
+    "crawled_at": "2026-12-27T20:58:40+09:00",
     "feed_posts": 7,
-    "pages": 0,
-    "status": "active"
+    "pages": 23,
+    "status": "done"
    },
    "glok_0501": {
     "feed_posts": 2,
@@ -2444,7 +2488,7 @@
    "gono_kotkat_165": {
     "feed_posts": 6,
     "pages": 0,
-    "status": "pending"
+    "status": "active"
    },
    "goodbyepjy": {
     "crawled_at": "2026-12-27T19:56:00+09:00",
@@ -2458,7 +2502,7 @@
     "status": "pending"
    },
    "granfondoluc": {
-    "feed_posts": 1,
+    "feed_posts": 2,
     "pages": 0,
     "status": "pending"
    },
@@ -2473,9 +2517,10 @@
     "status": "pending"
    },
    "hako_kon": {
+    "crawled_at": "2026-12-27T20:58:40+09:00",
     "feed_posts": 8,
-    "pages": 0,
-    "status": "active"
+    "pages": 23,
+    "status": "done"
    },
    "hammer0101": {
     "feed_posts": 5,
@@ -2518,9 +2563,10 @@
     "status": "pending"
    },
    "hendrielohuis": {
+    "crawled_at": "2026-12-27T20:58:40+09:00",
     "feed_posts": 7,
-    "pages": 0,
-    "status": "active"
+    "pages": 23,
+    "status": "done"
    },
    "henryoznzjr": {
     "feed_posts": 1,
@@ -2540,7 +2586,7 @@
    "hhhifds": {
     "feed_posts": 6,
     "pages": 0,
-    "status": "pending"
+    "status": "active"
    },
    "hicmk5": {
     "feed_posts": 2,
@@ -2593,9 +2639,10 @@
     "status": "pending"
    },
    "i_liato": {
+    "crawled_at": "2026-12-27T20:58:40+09:00",
     "feed_posts": 7,
-    "pages": 0,
-    "status": "active"
+    "pages": 23,
+    "status": "done"
    },
    "idasskafferi": {
     "feed_posts": 2,
@@ -2603,9 +2650,10 @@
     "status": "pending"
    },
    "imaichi_exp": {
+    "crawled_at": "2026-12-27T20:58:40+09:00",
     "feed_posts": 9,
-    "pages": 0,
-    "status": "active"
+    "pages": 23,
+    "status": "done"
    },
    "indrimilanlrwd": {
     "feed_posts": 1,
@@ -2664,9 +2712,10 @@
     "status": "pending"
    },
    "jacobsun_jacob": {
+    "crawled_at": "2026-12-27T20:58:40+09:00",
     "feed_posts": 7,
-    "pages": 0,
-    "status": "active"
+    "pages": 23,
+    "status": "done"
    },
    "jaddwatches": {
     "feed_posts": 4,
@@ -2679,9 +2728,10 @@
     "status": "pending"
    },
    "jamat_e_islami3": {
+    "crawled_at": "2026-12-27T20:58:40+09:00",
     "feed_posts": 8,
-    "pages": 0,
-    "status": "active"
+    "pages": 23,
+    "status": "done"
    },
    "janasousa09": {
     "feed_posts": 5,
@@ -2749,14 +2799,15 @@
     "status": "pending"
    },
    "jesus_mayo98": {
+    "crawled_at": "2026-12-27T20:58:40+09:00",
     "feed_posts": 7,
-    "pages": 0,
-    "status": "active"
+    "pages": 23,
+    "status": "done"
    },
    "jimenasanders": {
     "feed_posts": 6,
     "pages": 0,
-    "status": "pending"
+    "status": "active"
    },
    "jimywiliam": {
     "feed_posts": 2,
@@ -2940,9 +2991,10 @@
     "status": "pending"
    },
    "kotado_6": {
+    "crawled_at": "2026-12-27T20:58:40+09:00",
     "feed_posts": 8,
-    "pages": 0,
-    "status": "active"
+    "pages": 23,
+    "status": "done"
    },
    "kristincpierce": {
     "feed_posts": 1,
@@ -2987,7 +3039,7 @@
    "kyler671462": {
     "feed_posts": 7,
     "pages": 0,
-    "status": "pending"
+    "status": "active"
    },
    "kyutzjanine": {
     "feed_posts": 3,
@@ -2996,14 +3048,15 @@
    },
    "l3MJ9ztWQ132698": {
     "crawled_at": "2026-12-27T19:56:00+09:00",
-    "feed_posts": 9,
+    "feed_posts": 10,
     "pages": 25,
     "status": "done"
    },
    "l8w3m": {
+    "crawled_at": "2026-12-27T20:58:40+09:00",
     "feed_posts": 10,
-    "pages": 0,
-    "status": "active"
+    "pages": 23,
+    "status": "done"
    },
    "lOV3ROB94": {
     "feed_posts": 2,
@@ -3013,7 +3066,7 @@
    "lanie29785": {
     "feed_posts": 7,
     "pages": 0,
-    "status": "pending"
+    "status": "active"
    },
    "leleledm": {
     "feed_posts": 1,
@@ -3049,7 +3102,7 @@
    "lin22142000": {
     "feed_posts": 6,
     "pages": 0,
-    "status": "pending"
+    "status": "active"
    },
    "lindawindaudt7": {
     "feed_posts": 1,
@@ -3079,7 +3132,7 @@
    "luisalfonzi": {
     "feed_posts": 6,
     "pages": 0,
-    "status": "pending"
+    "status": "active"
    },
    "lutfigunayp8": {
     "feed_posts": 1,
@@ -3223,7 +3276,7 @@
     "status": "pending"
    },
    "miameowb9hn2": {
-    "feed_posts": 3,
+    "feed_posts": 4,
     "pages": 0,
     "status": "pending"
    },
@@ -3296,7 +3349,7 @@
    "montxan": {
     "feed_posts": 7,
     "pages": 0,
-    "status": "pending"
+    "status": "active"
    },
    "moro_giorgia": {
     "feed_posts": 4,
@@ -3377,7 +3430,7 @@
    "nhsteenward": {
     "feed_posts": 6,
     "pages": 0,
-    "status": "pending"
+    "status": "active"
    },
    "nicholaslay670": {
     "feed_posts": 1,
@@ -3492,7 +3545,7 @@
     "status": "pending"
    },
    "oofddspigf": {
-    "feed_posts": 2,
+    "feed_posts": 4,
     "pages": 0,
     "status": "pending"
    },
@@ -3672,7 +3725,7 @@
     "status": "pending"
    },
    "riank2": {
-    "feed_posts": 1,
+    "feed_posts": 2,
     "pages": 0,
     "status": "pending"
    },
@@ -3684,12 +3737,12 @@
    "rjkmZwnp2nFFtJM": {
     "feed_posts": 6,
     "pages": 0,
-    "status": "pending"
+    "status": "active"
    },
    "rknk1145": {
     "feed_posts": 7,
     "pages": 0,
-    "status": "pending"
+    "status": "active"
    },
    "rnWESDTw4n38429": {
     "feed_posts": 1,
@@ -3717,9 +3770,10 @@
     "status": "pending"
    },
    "rosestephix": {
+    "crawled_at": "2026-12-27T20:58:40+09:00",
     "feed_posts": 8,
-    "pages": 0,
-    "status": "active"
+    "pages": 23,
+    "status": "done"
    },
    "rqx0nv": {
     "feed_posts": 2,
@@ -3737,9 +3791,10 @@
     "status": "pending"
    },
    "ryohtaa": {
+    "crawled_at": "2026-12-27T20:58:40+09:00",
     "feed_posts": 8,
-    "pages": 0,
-    "status": "active"
+    "pages": 23,
+    "status": "done"
    },
    "ryotandc": {
     "feed_posts": 3,
@@ -3774,7 +3829,7 @@
    "sabeswari1": {
     "feed_posts": 6,
     "pages": 0,
-    "status": "pending"
+    "status": "active"
    },
    "sahrasarism6qn": {
     "feed_posts": 1,
@@ -3799,7 +3854,7 @@
    "sankevinto": {
     "feed_posts": 7,
     "pages": 0,
-    "status": "pending"
+    "status": "active"
    },
    "sara51669548": {
     "feed_posts": 4,
@@ -3807,9 +3862,10 @@
     "status": "pending"
    },
    "saude234566789": {
-    "feed_posts": 10,
-    "pages": 0,
-    "status": "active"
+    "crawled_at": "2026-12-27T20:58:40+09:00",
+    "feed_posts": 12,
+    "pages": 23,
+    "status": "done"
    },
    "scatkins1": {
     "feed_posts": 1,
@@ -3839,7 +3895,7 @@
    "seiyokuno_mazin": {
     "feed_posts": 6,
     "pages": 0,
-    "status": "pending"
+    "status": "active"
    },
    "senator28257195": {
     "feed_posts": 5,
@@ -3864,7 +3920,7 @@
    "sevartomka": {
     "feed_posts": 7,
     "pages": 0,
-    "status": "pending"
+    "status": "active"
    },
    "shibaken280": {
     "crawled_at": "2026-12-26T02:23:41+09:00",
@@ -3908,7 +3964,7 @@
     "status": "pending"
    },
    "sisiladiragf": {
-    "feed_posts": 3,
+    "feed_posts": 4,
     "pages": 0,
     "status": "pending"
    },
@@ -3950,14 +4006,15 @@
     "status": "pending"
    },
    "stamatia7": {
+    "crawled_at": "2026-12-27T20:58:40+09:00",
     "feed_posts": 8,
-    "pages": 0,
-    "status": "active"
+    "pages": 23,
+    "status": "done"
    },
    "stephaniesnrvq": {
     "feed_posts": 7,
     "pages": 0,
-    "status": "pending"
+    "status": "active"
    },
    "stephenlkcx93": {
     "feed_posts": 1,
@@ -3986,7 +4043,7 @@
     "status": "pending"
    },
    "sushmitasarkars": {
-    "feed_posts": 3,
+    "feed_posts": 4,
     "pages": 0,
     "status": "pending"
    },
@@ -4027,9 +4084,10 @@
     "status": "pending"
    },
    "the_amotinao": {
+    "crawled_at": "2026-12-27T20:58:40+09:00",
     "feed_posts": 8,
-    "pages": 0,
-    "status": "active"
+    "pages": 23,
+    "status": "done"
    },
    "thoalfqar254": {
     "feed_posts": 3,
@@ -4160,7 +4218,7 @@
    "verasimas": {
     "feed_posts": 7,
     "pages": 0,
-    "status": "pending"
+    "status": "active"
    },
    "veruscadebora": {
     "feed_posts": 4,
@@ -4183,9 +4241,9 @@
     "status": "pending"
    },
    "wallmelissa": {
-    "feed_posts": 7,
+    "feed_posts": 8,
     "pages": 0,
-    "status": "pending"
+    "status": "active"
    },
    "widyaellashirin": {
     "feed_posts": 2,
@@ -4220,7 +4278,7 @@
    "wxvq2a": {
     "feed_posts": 7,
     "pages": 0,
-    "status": "pending"
+    "status": "active"
    },
    "xGalleryDump": {
     "feed_posts": 2,
@@ -4235,7 +4293,7 @@
    "yakataofhiroshi": {
     "feed_posts": 7,
     "pages": 0,
-    "status": "pending"
+    "status": "active"
    },
    "yamamoto__1234": {
     "feed_posts": 2,
@@ -4270,7 +4328,7 @@
    "ytgroupchatsz": {
     "feed_posts": 7,
     "pages": 0,
-    "status": "pending"
+    "status": "active"
    },
    "yu95s9": {
     "feed_posts": 3,
@@ -4337,17 +4395,17 @@
   "observed_at": null,
   "reads_left_minute": null,
   "reads_left_today": null,
-  "used": 78,
+  "used": 102,
   "utc_day": "2026-12-27"
  },
  "errors": [],
  "excluded_counts": {
-  "foreign": 66,
+  "foreign": 76,
   "friend": 92,
   "minor": 23,
   "nonconsent": 0,
   "phrase": 0,
-  "voyeur": 3
+  "voyeur": 4
  },
  "friend_import": {
   "added": 3042,
@@ -4368,21 +4426,26 @@
   "by_source": {
    "account": {
     "actions": {
-     "excluded": 1,
-     "feed": 108,
-     "merged": 6,
-     "no-gofile": 13,
-     "seen": 2
+     "excluded": 6,
+     "feed": 104,
+     "merged": 5,
+     "no-gofile": 12,
+     "seen": 3
     },
     "calls": 12,
     "fetched": 130,
-    "new": 22
+    "new": 21
    },
    "latest": {
-    "actions": {},
-    "calls": 1,
-    "fetched": 0,
-    "new": 0
+    "actions": {
+     "excluded": 4,
+     "feed": 105,
+     "no-gofile": 17,
+     "seen": 30
+    },
+    "calls": 6,
+    "fetched": 139,
+    "new": 26
    },
    "timeline": {
     "actions": {},
@@ -4392,34 +4455,35 @@
    },
    "top": {
     "actions": {
-     "feed": 6,
-     "seen": 26
+     "excluded": 1,
+     "feed": 5,
+     "seen": 25
     },
     "calls": 4,
-    "fetched": 32,
+    "fetched": 31,
     "new": 0
    }
   },
   "closed": true,
-  "id": "20261227T105727Z-45a9d1",
+  "id": "20261227T115811Z-4d3e64",
   "latest_done": true,
-  "latest_pages": 1,
-  "new_posts": 22,
+  "latest_pages": 6,
+  "new_posts": 47,
   "pages": 1,
-  "round": 16,
-  "started_at": "2026-12-27T19:57:27+09:00",
+  "round": 18,
+  "started_at": "2026-12-27T20:58:11+09:00",
   "sweep_newest_id": "2137070976135234010",
   "timeline_done": true,
   "top_done": true,
   "top_pages": 4,
-  "used": 18
+  "used": 24
  },
  "search": {
   "latest": {
-   "newest_id": "2137139049962119514",
+   "newest_id": "2137154526704488561",
    "pagination_token": null,
-   "since_id": "2137139049962119514",
-   "sweep_newest_id": "2137139049962119514"
+   "since_id": "2137154526704488561",
+   "sweep_newest_id": "2137154526704488561"
   },
   "top": {
    "pagination_token": null
@@ -4728,6 +4792,53 @@
     "new_posts": 22,
     "started_at": "2026-12-27T19:57:27+09:00",
     "used": 18
+   },
+   {
+    "by_source": {
+     "account": {
+      "actions": {
+       "excluded": 6,
+       "feed": 104,
+       "merged": 5,
+       "no-gofile": 12,
+       "seen": 3
+      },
+      "calls": 12,
+      "fetched": 130,
+      "new": 21
+     },
+     "latest": {
+      "actions": {
+       "excluded": 4,
+       "feed": 105,
+       "no-gofile": 17,
+       "seen": 30
+      },
+      "calls": 6,
+      "fetched": 139,
+      "new": 26
+     },
+     "timeline": {
+      "actions": {},
+      "calls": 1,
+      "fetched": 0,
+      "new": 0
+     },
+     "top": {
+      "actions": {
+       "excluded": 1,
+       "feed": 5,
+       "seen": 25
+      },
+      "calls": 4,
+      "fetched": 31,
+      "new": 0
+     }
+    },
+    "id": "20261227T115811Z-4d3e64",
+    "new_posts": 47,
+    "started_at": "2026-12-27T20:58:11+09:00",
+    "used": 24
    }
   ]
  },
