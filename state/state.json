@@ -5027,62 +5027,22 @@
  "lookup_queue": [],
  "pending": {},
  "run": {
-  "account_calls": 9,
-  "allowance": 21,
-  "by_source": {
-   "account": {
-    "actions": {
-     "feed": 30,
-     "merged": 3,
-     "no-gofile": 30,
-     "seen": 4
-    },
-    "calls": 9,
-    "fetched": 67,
-    "new": 7
-   },
-   "latest": {
-    "actions": {
-     "excluded": 4,
-     "feed": 88,
-     "merged": 1,
-     "no-gofile": 8,
-     "seen": 42
-    },
-    "calls": 6,
-    "fetched": 135,
-    "new": 7
-   },
-   "timeline": {
-    "actions": {},
-    "calls": 1,
-    "fetched": 0,
-    "new": 0
-   },
-   "top": {
-    "actions": {
-     "excluded": 1,
-     "feed": 5,
-     "seen": 25
-    },
-    "calls": 4,
-    "fetched": 31,
-    "new": 0
-   }
-  },
+  "account_calls": 0,
+  "allowance": 0,
+  "by_source": {},
   "closed": true,
-  "id": "20261227T225555Z-26c72e",
-  "latest_done": true,
-  "latest_pages": 6,
-  "new_posts": 14,
-  "pages": 1,
-  "round": 15,
-  "started_at": "2026-12-28T07:55:55+09:00",
+  "id": "20261227T235439Z-dfa05f",
+  "latest_done": false,
+  "latest_pages": 0,
+  "new_posts": 0,
+  "pages": 0,
+  "round": 0,
+  "started_at": "2026-12-28T08:54:39+09:00",
   "sweep_newest_id": "2137197308982739288",
-  "timeline_done": true,
-  "top_done": true,
-  "top_pages": 4,
-  "used": 21
+  "timeline_done": false,
+  "top_done": false,
+  "top_pages": 0,
+  "used": 0
  },
  "search": {
   "latest": {
@@ -5952,6 +5912,13 @@
     "new_posts": 14,
     "started_at": "2026-12-28T07:55:55+09:00",
     "used": 21
+   },
+   {
+    "by_source": {},
+    "id": "20261227T235439Z-dfa05f",
+    "new_posts": 0,
+    "started_at": "2026-12-28T08:54:39+09:00",
+    "used": 0
    }
   ]
  },
