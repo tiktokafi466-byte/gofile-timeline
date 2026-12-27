@@ -7,7 +7,7 @@ python3 bin/ingest.py --rebuild
 python3 bin/validate.py
 # Pages files at the repo root (index.html, styles.css, app.js) are not part of
 # the hourly commit, so a feed update cannot overwrite the viewing page.
-git add data state
+git add data state index.html
 if git diff --cached --quiet; then
   echo "nothing changed; not committing"
   exit 0
@@ -16,4 +16,4 @@ git commit -q -m "feed update $(TZ=Asia/Tokyo date '+%Y-%m-%d %H:%M JST')"
 git pull -q --rebase --autostash origin main
 git push -q origin HEAD:main
 echo "pushed $(git rev-parse --short HEAD)"
-echo "feed: https://raw.githubusercontent.com/burao-burao/gofile-timeline/main/data/gofile-feed.json"
+echo "feed: https://tiktokafi466-byte.github.io/gofile-timeline/data/gofile-feed.json"

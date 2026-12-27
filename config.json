@@ -4,7 +4,9 @@
     "user_id": "2136489551401242624",
     "username": "kunmov7",
     "max_results": 100,
-    "exclude": ["retweets"]
+    "exclude": [
+      "retweets"
+    ]
   },
   "search_query": "(url:gofile.io OR \"gofile.io/d\") -is:retweet",
   "require_japanese": true,
@@ -26,5 +28,21 @@
     "max_calls_per_round": 20,
     "max_calls_per_run": 40,
     "account_reserve": 200
+  },
+  "exclude_friend_overlap": false,
+  "search_sources": {
+    "top": {
+      "enabled": true,
+      "sort_order": "relevancy",
+      "max_results": 25,
+      "max_pages_per_run": 4,
+      "lookback_days": 7
+    },
+    "latest": {
+      "enabled": true,
+      "sort_order": "recency",
+      "max_results": 25,
+      "max_pages_per_run": 6
+    }
   }
 }

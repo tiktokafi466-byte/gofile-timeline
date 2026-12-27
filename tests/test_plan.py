@@ -3,6 +3,11 @@ import os
 import unittest
 
 from helpers import TempRoot, timeline_payload, x_post, x_user
+from datetime import datetime, timedelta, timezone
+
+
+def recent_utc():
+    return (datetime.now(timezone.utc) - timedelta(minutes=30)).strftime("%Y-%m-%dT%H:%M:%S.000Z")
 
 
 class PlanTests(unittest.TestCase):
@@ -21,7 +26,7 @@ class PlanTests(unittest.TestCase):
         now = common.now_utc()
         plan.start_run(st, now, cfg)
         calls, info = plan.make_plan(st, posts, now, cfg)
-        self.assertEqual(len(calls), 1)
+        self.assertEqual([c["kind"] for c in calls], ["timeline", "top", "latest"])
         call = calls[0]
         self.assertEqual(call["tool"], "get_users_timeline")
         args = call["arguments"]
@@ -70,7 +75,7 @@ class PlanTests(unittest.TestCase):
         run = plan.start_run(st, now, cfg)
         friend = FriendIndex()
         page1 = timeline_payload(
-            [x_post("900", "日本語の投稿", urls=["https://gofile.io/d/aaa"])],
+            [x_post("900", "日本語の投稿", urls=["https://gofile.io/d/aaa"], created=recent_utc())],
             [x_user()],
             next_token="NEXTPAGE",
         )
@@ -79,7 +84,7 @@ class PlanTests(unittest.TestCase):
         self.assertFalse(run["timeline_done"])
         self.assertEqual(st["timeline"]["newest_id"], "900")
         page2 = timeline_payload(
-            [x_post("800", "二つ目の日本語", urls=["https://gofile.io/d/bbb"], created="2026-12-25T11:00:00.000Z")],
+            [x_post("800", "二つ目の日本語", urls=["https://gofile.io/d/bbb"], created=recent_utc())],
             [x_user()],
         )
         ingest.absorb_timeline(st, posts, seen, page2, now, cfg, {"kind": "timeline"}, run, friend)
@@ -100,8 +105,11 @@ class PlanTests(unittest.TestCase):
         calls, _ = plan.make_plan(st, posts, now, cfg)
         self.assertEqual(calls[0]["tool"], "get_users_timeline")
         run["timeline_done"] = True
+        run["top_done"] = True
+        run["latest_done"] = True
         calls, _ = plan.make_plan(st, posts, now, cfg)
         self.assertEqual(calls[0]["tool"], "search_posts_all")
+        self.assertEqual(calls[0]["kind"], "account")
         self.assertIn("from:alice", calls[0]["arguments"]["query"])
         self.assertIn("gofile.io", calls[0]["arguments"]["query"])
 

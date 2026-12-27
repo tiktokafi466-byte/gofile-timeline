@@ -62,7 +62,7 @@ class FilterTests(unittest.TestCase):
         self.assertNotIn("https://", posts["14"]["text"])
         self.assertEqual(posts["14"]["gofile_titles"]["https://gofile.io/d/fromtco"], "fromtco · Gofile")
 
-    def test_internal_text_merge_keeps_higher_impressions(self):
+    def test_same_short_text_with_different_links_is_not_merged(self):
         from decide import handle_found_post
         from friend import FriendIndex
         import common
@@ -70,8 +70,24 @@ class FilterTests(unittest.TestCase):
         cfg = common.load_config()
         now = common.now_utc()
         friend = FriendIndex()
-        low = x_post("21", "同じ配布文", impressions=3, urls=["https://gofile.io/d/one"])
-        high = x_post("22", "同じ配布文", impressions=30, urls=["https://gofile.io/d/two"])
+        low = x_post("21", "配布", impressions=3, urls=["https://gofile.io/d/one"])
+        high = x_post("22", "配布", impressions=30, urls=["https://gofile.io/d/two"])
+        handle_found_post(st, posts, seen, low, {"u-alice": x_user()}, now, cfg, friend)
+        handle_found_post(st, posts, seen, high, {"u-alice": x_user()}, now, cfg, friend)
+        self.assertIn("21", posts)
+        self.assertIn("22", posts)
+        self.assertNotIn("merged_ids", posts["22"])
+
+    def test_same_link_and_same_text_merge_keeps_higher_impressions(self):
+        from decide import handle_found_post
+        from friend import FriendIndex
+        import common
+        posts, seen, st = {}, {}, {"excluded_counts": {}}
+        cfg = common.load_config()
+        now = common.now_utc()
+        friend = FriendIndex()
+        low = x_post("21", "同じ配布文", impressions=3, urls=["https://gofile.io/d/same"])
+        high = x_post("22", "同じ配布文", impressions=30, urls=["https://gofile.io/d/same"])
         handle_found_post(st, posts, seen, low, {"u-alice": x_user()}, now, cfg, friend)
         handle_found_post(st, posts, seen, high, {"u-alice": x_user()}, now, cfg, friend)
         self.assertIn("22", posts)
@@ -79,7 +95,22 @@ class FilterTests(unittest.TestCase):
         self.assertEqual(posts["22"]["merged_ids"], ["21"])
         self.assertEqual(posts["22"]["impressions"], 30)
 
-    def test_internal_gofile_merge(self):
+    def test_same_gofile_link_with_different_text_stays_separate(self):
+        from decide import handle_found_post
+        from friend import FriendIndex
+        import common
+        posts, seen, st = {}, {}, {"excluded_counts": {}}
+        cfg = common.load_config()
+        now = common.now_utc()
+        friend = FriendIndex()
+        a = x_post("31", "本文その一", impressions=5, urls=["https://gofile.io/d/shared"])
+        b = x_post("32", "本文その二", impressions=50, urls=["https://www.gofile.io/d/shared"])
+        handle_found_post(st, posts, seen, a, {"u-alice": x_user()}, now, cfg, friend)
+        handle_found_post(st, posts, seen, b, {"u-alice": x_user()}, now, cfg, friend)
+        self.assertIn("31", posts)
+        self.assertIn("32", posts)
+
+    def _old_internal_gofile_merge(self):
         from decide import handle_found_post
         from friend import FriendIndex
         import common

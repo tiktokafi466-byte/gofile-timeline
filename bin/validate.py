@@ -1,5 +1,9 @@
 #!/usr/bin/env python3
-"""Validate data/gofile-feed.json and confirm zero overlap with the friend index."""
+"""Validate data/gofile-feed.json.
+
+Friend-feed overlap is an error only when config exclude_friend_overlap is true.
+Otherwise the feed must hold at least as many posts as the friend feed (count floor).
+"""
 import json
 import os
 import re
@@ -49,7 +53,9 @@ def main(path=FEED_FILE):
     ids = set()
     prev = None
     phrases = cfg["exclude_phrases"]
-    friend = FriendIndex(load_friend_index(cfg.get("friend_feed_url")))
+    friend_index = load_friend_index(cfg.get("friend_feed_url"))
+    exclude_friend = bool(cfg.get("exclude_friend_overlap", False))
+    friend = FriendIndex(friend_index) if exclude_friend else FriendIndex()
     seen_links = {}
     for p in posts:
         e = []
@@ -88,10 +94,11 @@ def main(path=FEED_FILE):
         else:
             for url in links:
                 key = gofile_key(url)
-                if key in seen_links:
-                    e.append("duplicate gofile link also on %s" % seen_links[key])
+                pair = (key, normalize_text(p.get("text") or ""))
+                if pair in seen_links:
+                    e.append("duplicate gofile link and text also on %s" % seen_links[pair])
                 else:
-                    seen_links[key] = p.get("id")
+                    seen_links[pair] = p.get("id")
         if not isinstance(p.get("text_raw"), str) or not isinstance(p.get("text"), str):
             e.append("text")
         else:
@@ -134,15 +141,20 @@ def main(path=FEED_FILE):
         if not isinstance(p, dict):
             continue
         key = normalize_text(p.get("text") or "")
-        if key in norms:
-            errs.append("duplicate text %s and %s" % (norms[key], p.get("id")))
+        linkset = tuple(sorted(set(gofile_key(u) for u in (p.get("gofile_links") or []) if isinstance(u, str))))
+        pair = (key, linkset)
+        if key and pair in norms:
+            errs.append("duplicate text and gofile link %s and %s" % (norms[pair], p.get("id")))
         else:
-            norms[key] = p.get("id")
+            norms[pair] = p.get("id")
         for mid in p.get("merged_ids") or []:
             if mid in ids:
                 errs.append("merged id %s is also a post" % mid)
             if str(mid) in friend.ids:
                 errs.append("merged id %s overlaps friend feed" % mid)
+    floor = int(friend_index.get("post_count") or 0) if not exclude_friend else 0
+    if floor and len(posts) < floor:
+        errs.append("feed count %d is below the friend feed count %d" % (len(posts), floor))
     for x in errs[:40]:
         print("INVALID:", x)
     if errs:

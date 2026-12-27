@@ -37,6 +37,11 @@ DEFAULTS = {
     },
     "search_query": "(url:gofile.io OR \"gofile.io/d\") -is:retweet",
     "require_japanese": True,
+    "exclude_friend_overlap": False,
+    "search_sources": {
+        "top": {"enabled": True, "sort_order": "relevancy", "max_results": 25, "max_pages_per_run": 4, "lookback_days": 7},
+        "latest": {"enabled": True, "sort_order": "recency", "max_results": 25, "max_pages_per_run": 6},
+    },
     "exclude_phrases": [],
     "gone_keep_days": 7,
     "max_posts": 20000,
@@ -176,6 +181,20 @@ def normalize_config(raw):
     cfg["friend_feed_url"] = str(cfg.get("friend_feed_url") or DEFAULTS["friend_feed_url"])
     cfg["search_query"] = str(cfg.get("search_query") or DEFAULTS["search_query"])
     cfg["require_japanese"] = bool(cfg.get("require_japanese", True))
+    cfg["exclude_friend_overlap"] = bool(cfg.get("exclude_friend_overlap", False))
+    sources = {}
+    raw_sources = cfg.get("search_sources") if isinstance(cfg.get("search_sources"), dict) else {}
+    for name, base in DEFAULTS["search_sources"].items():
+        src = dict(base)
+        if isinstance(raw_sources.get(name), dict):
+            src.update(raw_sources[name])
+        src["enabled"] = bool(src.get("enabled", True))
+        src["sort_order"] = src.get("sort_order") if src.get("sort_order") in ("recency", "relevancy") else base["sort_order"]
+        src["max_results"] = max(10, min(500, int(src.get("max_results") or 100)))
+        src["max_pages_per_run"] = max(1, int(src.get("max_pages_per_run") or base["max_pages_per_run"]))
+        src["lookback_days"] = max(0, int(src.get("lookback_days") or 0))
+        sources[name] = src
+    cfg["search_sources"] = sources
     cfg["gone_keep_days"] = max(0, int(cfg["gone_keep_days"]))
     cfg["max_posts"] = max(1, int(cfg["max_posts"]))
     cfg["max_feed_bytes"] = max(1000, int(cfg["max_feed_bytes"]))

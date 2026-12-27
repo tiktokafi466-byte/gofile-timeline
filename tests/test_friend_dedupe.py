@@ -43,7 +43,7 @@ class FriendDedupeTests(unittest.TestCase):
         self.assertIn(normalize_text("こんにちは"), index["texts"])
 
     def test_exclude_by_id(self):
-        self.root.setup(friend_index=self._index(ids=["200"]))
+        self.root.setup(config={"exclude_friend_overlap": True}, friend_index=self._index(ids=["200"]))
         from decide import handle_found_post
         from friend import FriendIndex, load_friend_index
         posts, seen, st = {}, {}, {"excluded_counts": {}}
@@ -55,7 +55,7 @@ class FriendDedupeTests(unittest.TestCase):
         self.assertTrue(str(seen["200"]).startswith("excluded:friend"))
 
     def test_exclude_by_merged_id(self):
-        self.root.setup(friend_index=self._index(ids=["301"]))
+        self.root.setup(config={"exclude_friend_overlap": True}, friend_index=self._index(ids=["301"]))
         from decide import handle_found_post
         from friend import FriendIndex, load_friend_index
         posts, seen, st = {}, {}, {"excluded_counts": {}}
@@ -67,7 +67,7 @@ class FriendDedupeTests(unittest.TestCase):
 
     def test_exclude_by_gofile_url(self):
         from textutil import gofile_key
-        self.root.setup(friend_index=self._index(gofile_links=[gofile_key("https://gofile.io/d/SameLink")]))
+        self.root.setup(config={"exclude_friend_overlap": True}, friend_index=self._index(gofile_links=[gofile_key("https://gofile.io/d/SameLink")]))
         from decide import handle_found_post
         from friend import FriendIndex, load_friend_index
         posts, seen, st = {}, {}, {"excluded_counts": {}}
@@ -79,7 +79,7 @@ class FriendDedupeTests(unittest.TestCase):
 
     def test_exclude_by_normalized_text(self):
         from textutil import normalize_text
-        self.root.setup(friend_index=self._index(texts=[normalize_text("同じ本文です")]))
+        self.root.setup(config={"exclude_friend_overlap": True}, friend_index=self._index(texts=[normalize_text("同じ本文です")]))
         from decide import handle_found_post
         from friend import FriendIndex, load_friend_index
         posts, seen, st = {}, {}, {"excluded_counts": {}}
@@ -90,7 +90,7 @@ class FriendDedupeTests(unittest.TestCase):
         self.assertEqual(posts, {})
 
     def test_keeps_non_overlapping_japanese_gofile_post(self):
-        self.root.setup(friend_index=self._index(ids=["1"], gofile_links=["gofile.io/d/old"], texts=["古い本文"]))
+        self.root.setup(config={"exclude_friend_overlap": True}, friend_index=self._index(ids=["1"], gofile_links=["gofile.io/d/old"], texts=["古い本文"]))
         from decide import handle_found_post
         from friend import FriendIndex, load_friend_index
         posts, seen, st = {}, {}, {"excluded_counts": {}}
@@ -103,7 +103,7 @@ class FriendDedupeTests(unittest.TestCase):
 
     def test_fetch_failure_falls_back_to_cache(self):
         cached = self._index(ids=["9"], gofile_links=["gofile.io/d/cached"], texts=["cached text"])
-        self.root.setup(friend_index=cached)
+        self.root.setup(config={"exclude_friend_overlap": True}, friend_index=cached)
         from friend import load_friend_index, sync_friend_index
         import common
 
@@ -127,6 +127,19 @@ class FriendDedupeTests(unittest.TestCase):
         self.assertFalse(fallback)
         self.assertEqual(sorted(index["ids"]), ["77", "78"])
         self.assertEqual(load_friend_index()["ids"], index["ids"])
+
+    def test_overlap_is_kept_when_friend_exclusion_is_off(self):
+        self.root.setup(friend_index=self._index(ids=["700"]))
+        from decide import handle_found_post
+        from friend import FriendIndex, load_friend_index
+        import common
+        self.assertFalse(common.load_config()["exclude_friend_overlap"])
+        posts, seen, st = {}, {}, {"excluded_counts": {}}
+        friend = FriendIndex(load_friend_index())
+        post = x_post("700", "日本語です", urls=["https://gofile.io/d/zzz"])
+        action = handle_found_post(st, posts, seen, post, {"u-alice": x_user()}, common.now_utc(), common.load_config(), friend)
+        self.assertEqual(action, "feed")
+        self.assertIn("700", posts)
 
 
 if __name__ == "__main__":

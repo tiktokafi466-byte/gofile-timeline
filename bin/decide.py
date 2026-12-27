@@ -1,4 +1,4 @@
-"""Qualify timeline posts, drop friend-feed overlap, and merge local duplicates."""
+"""Qualify collected posts, optionally drop friend-feed overlap, and merge local duplicates."""
 from common import as_int, jst_iso, parse_iso
 from friend import FriendIndex
 from textutil import (
@@ -129,8 +129,11 @@ def _merge_into(keep, other, posts, seen):
 
 
 def collapse_duplicates(posts, seen):
-    """Fold posts that share normalized text or any gofile.io URL.
+    """Fold posts that are the same post content: same normalized text AND a shared gofile.io URL.
 
+    Two different posts are never folded just because they share a short caption such as
+    "配布" while pointing at different gofile.io links, and posts that share one gofile.io
+    link but have different text stay separate (the friend's feed counts those separately).
     The representative is the one with more impressions. Other ids go on merged_ids.
     """
     changed = True
@@ -142,10 +145,10 @@ def collapse_duplicates(posts, seen):
                 continue
             key = _norm_of(post)
             post["norm"] = key
-            if key:
-                groups.setdefault(("text", key), []).append(pid)
+            if not key:
+                continue
             for link in _link_keys(post):
-                groups.setdefault(("gofile", link), []).append(pid)
+                groups.setdefault((key, link), []).append(pid)
         for ids in groups.values():
             uniq = []
             for pid in ids:
@@ -162,6 +165,13 @@ def collapse_duplicates(posts, seen):
                 changed = True
             if changed:
                 break
+
+
+def friend_filter(friend, cfg):
+    """Return the friend index only when friend-feed exclusion is switched on."""
+    if cfg is not None and not cfg.get("exclude_friend_overlap", False):
+        return None
+    return friend
 
 
 def drop_friend_overlap(st, posts, seen, friend):
@@ -185,6 +195,7 @@ def drop_friend_overlap(st, posts, seen, friend):
 
 
 def classify_post(post, phrases, users=None, cfg=None, friend=None):
+    friend = friend_filter(friend, cfg)
     if is_retweet(post):
         return "repost", None
     blob = context_text(post)
@@ -210,6 +221,7 @@ def classify_post(post, phrases, users=None, cfg=None, friend=None):
 
 
 def accept_ready(st, posts, seen, rec, now, cfg, friend=None):
+    friend = friend_filter(friend, cfg)
     pid = str(rec["id"])
     reason = exclusion_reason(
         rec.get("text_raw") or "",
@@ -248,6 +260,7 @@ def accept_ready(st, posts, seen, rec, now, cfg, friend=None):
 
 
 def refresh_existing(st, posts, seen, post, users, now, cfg, friend=None):
+    friend = friend_filter(friend, cfg)
     pid = str(post["id"])
     p = posts[pid]
     author = author_of(post, users)
@@ -298,7 +311,7 @@ def handle_found_post(st, posts, seen, post, users, now, cfg, friend=None):
     pid = str(post["id"])
     if pid in posts:
         return refresh_existing(st, posts, seen, post, users, now, cfg, friend)
-    if pid in seen and pid not in posts:
+    if pid in seen and pid not in posts and seen.get(pid) != "no-gofile":
         return "seen"
     action, info = classify_post(post, cfg["exclude_phrases"], users, cfg, friend)
     if action == "repost":

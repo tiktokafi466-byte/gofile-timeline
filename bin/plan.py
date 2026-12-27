@@ -7,13 +7,17 @@
 The scripts never call X. An agent runs the printed calls with the X MCP tools
 and passes the result files to bin/ingest.py.
 
-Primary source is get_users_timeline for the configured user. since_id and
-pagination_token live in state/state.json so a run can resume without missing
-pages. Optional account-history crawl uses search_posts_all after the timeline
-pages for this run are done.
+Sources, all planned on every run:
+  timeline  get_users_timeline for the configured user (user-X), retweets excluded
+  top       search_posts_all (x) sort_order "relevancy"  -- X search "Top"
+  latest    search_posts_all (x) sort_order "recency"    -- X search "Latest"
+since_id and pagination tokens live in state/state.json so a run can resume
+without missing pages. Optional account-history crawl uses search_posts_all
+after the three main sources for this run are done.
 """
 import json
 import sys
+from datetime import timedelta
 import uuid
 
 from accounts import (crawl_arguments, crawl_enabled, enqueue_from_posts,
@@ -44,6 +48,11 @@ def start_run(st, now, cfg, cap=None):
         "round": 0,
         "pages": 0,
         "timeline_done": False,
+        "top_done": not cfg["search_sources"]["top"]["enabled"],
+        "latest_done": not cfg["search_sources"]["latest"]["enabled"],
+        "top_pages": 0,
+        "latest_pages": 0,
+        "by_source": {},
         "new_posts": 0,
         "account_calls": 0,
         "closed": False,
@@ -69,6 +78,48 @@ def timeline_arguments(st, cfg, paging=False):
     elif since_id:
         args["since_id"] = str(since_id)
     return args
+
+
+def search_state(st, name):
+    searches = st.setdefault("search", {})
+    slot = searches.setdefault(name, {})
+    slot.setdefault("pagination_token", None)
+    if name == "latest":
+        slot.setdefault("since_id", None)
+        slot.setdefault("newest_id", None)
+        slot.setdefault("sweep_newest_id", None)
+    return slot
+
+
+def search_arguments(st, cfg, name):
+    src = cfg["search_sources"][name]
+    slot = search_state(st, name)
+    args = {
+        "query": cfg["search_query"],
+        "max_results": src["max_results"],
+        "sort_order": src["sort_order"],
+    }
+    args.update(SEARCH_ARGS)
+    if slot.get("pagination_token"):
+        args["next_token"] = slot["pagination_token"]
+    elif name == "latest" and slot.get("since_id"):
+        args["since_id"] = str(slot["since_id"])
+    elif name == "top" and int(src.get("lookback_days") or 0) > 0:
+        # Full-archive relevancy is dominated by old non-Japanese posts; a recent
+        # window makes X search "Top" return the popular recent posts.
+        start = now_utc() - timedelta(days=int(src["lookback_days"]))
+        args["start_time"] = start.strftime("%Y-%m-%dT%H:%M:%SZ")
+    return args
+
+
+def release_friend_exclusions(posts, seen, cfg):
+    """When friend overlap is no longer excluded, let those ids be judged again."""
+    if cfg.get("exclude_friend_overlap", False):
+        return 0
+    freed = [pid for pid, status in seen.items() if status == "excluded:friend" and pid not in posts]
+    for pid in freed:
+        del seen[pid]
+    return freed
 
 
 def want_timeline(st, run, cfg):
@@ -101,9 +152,39 @@ def make_plan(st, posts, now, cfg):
         add("timeline", "get_users_timeline", timeline_arguments(st, cfg, paging=(mode == "next")),
             page=mode)
 
+    run.setdefault("top_done", not cfg["search_sources"]["top"]["enabled"])
+    run.setdefault("latest_done", not cfg["search_sources"]["latest"]["enabled"])
+    for name in ("top", "latest"):
+        src = cfg["search_sources"][name]
+        if run.get(name + "_done") or not src["enabled"]:
+            run[name + "_done"] = True
+            continue
+        if int(run.get(name + "_pages") or 0) >= src["max_pages_per_run"]:
+            run[name + "_done"] = True
+            slot = search_state(st, name)
+            slot["pagination_token"] = None
+            if name == "latest" and slot.get("sweep_newest_id"):
+                slot["since_id"] = slot["sweep_newest_id"]
+            continue
+        slot = search_state(st, name)
+        add(name, "search_posts_all", search_arguments(st, cfg, name),
+            sort_order=src["sort_order"],
+            page="next" if slot.get("pagination_token") else "first")
+
+    queue = [x for x in (st.get("lookup_queue") or []) if isinstance(x, dict) and x.get("id")]
+    if queue and not mode:
+        batch = queue[:100]
+        ids = [str(x["id"]) for x in batch]
+        add("lookup", "get_posts_by_ids", {
+            "ids": ids,
+            "expansions": list(SEARCH_EXPANSIONS),
+            "post.fields": list(POST_FIELDS),
+            "user.fields": list(USER_FIELDS),
+        }, ids=ids, sources={str(x["id"]): x.get("source") or "lookup" for x in batch})
+
     crawl_left = max_crawl_calls_per_run(cfg) - int(run.get("account_calls") or 0)
-    timeline_busy = bool(mode)
-    if crawl_enabled(cfg) and crawl_left > 0 and not timeline_busy:
+    main_busy = bool(mode) or not run.get("top_done") or not run.get("latest_done") or bool(queue)
+    if crawl_enabled(cfg) and crawl_left > 0 and not main_busy:
         active = start_next_batch(st, cfg)
         if active:
             add("account", "search_posts_all", crawl_arguments(active, cfg, SEARCH_ARGS),
@@ -117,6 +198,9 @@ def make_plan(st, posts, now, cfg):
         calls = []
         if not run.get("timeline_done") and int(run.get("pages") or 0) >= cfg["max_pages_per_run"]:
             run["timeline_done"] = True
+        for name in ("top", "latest"):
+            if not run.get(name + "_done"):
+                run[name + "_done"] = True
     elif avail <= 0 and cap_min == 0 and desired:
         info["wait_seconds"] = 60
         info["reason"] = "minute-budget"
@@ -154,6 +238,7 @@ def print_plan(st, posts, now, cfg=None):
             "started_at": run.get("started_at"),
             "used": run.get("used", 0),
             "new_posts": run.get("new_posts", 0),
+            "by_source": run.get("by_source") or {},
         }])[-48:]
     stored = {}
     for c in calls:
@@ -179,6 +264,8 @@ def print_plan(st, posts, now, cfg=None):
         out["done"] = False
     if info.get("reason"):
         out["reason"] = info["reason"]
+    out["new_posts"] = int(run.get("new_posts") or 0)
+    out["by_source"] = run.get("by_source") or {}
     print(json.dumps(out, ensure_ascii=False, separators=(",", ":")))
     report_calls(run)
     return calls
@@ -196,6 +283,20 @@ def main():
         new_run = "--new-run" in sys.argv or not st.get("run")
         if new_run:
             sync_friend_index(cfg)
+            if not cfg.get("exclude_friend_overlap", False):
+                # Keep the takeover feed at or above the friend's count: merge any
+                # friend posts we do not have yet (read-only fetch of their JSON).
+                try:
+                    from friend import fetch_friend_feed
+                    from import_friend import merge_friend_feed
+                    stats = merge_friend_feed(fetch_friend_feed(cfg.get("friend_feed_url")), st, posts, seen, cfg, now)
+                    if stats.get("added"):
+                        log("friend merge: %s" % json.dumps(stats, ensure_ascii=False))
+                except Exception as exc:  # network failure: continue with what we have
+                    log("WARN: friend merge skipped (%s)" % exc)
+            freed = release_friend_exclusions(posts, seen, cfg)
+            if freed:
+                log("released %d ids previously excluded as friend overlap" % len(freed))
             start_run(st, now, cfg, cap)
         calls = print_plan(st, posts, now, cfg)
         save_all(st, posts, seen)

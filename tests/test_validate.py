@@ -67,7 +67,7 @@ class ValidateTests(unittest.TestCase):
         self.assertEqual(validate.main(), 1)
 
     def test_friend_id_overlap_fails(self):
-        self.root.setup(friend_index={
+        self.root.setup(config={"exclude_friend_overlap": True}, friend_index={
             "fetched_at": "2026-12-26T00:00:00+09:00",
             "source_url": "https://example.test/friend.json",
             "post_count": 1,
@@ -81,7 +81,7 @@ class ValidateTests(unittest.TestCase):
 
     def test_friend_gofile_overlap_fails(self):
         from textutil import gofile_key
-        self.root.setup(friend_index={
+        self.root.setup(config={"exclude_friend_overlap": True}, friend_index={
             "fetched_at": "2026-12-26T00:00:00+09:00",
             "source_url": "https://example.test/friend.json",
             "post_count": 1,
@@ -95,7 +95,7 @@ class ValidateTests(unittest.TestCase):
 
     def test_friend_text_overlap_fails(self):
         from textutil import normalize_text
-        self.root.setup(friend_index={
+        self.root.setup(config={"exclude_friend_overlap": True}, friend_index={
             "fetched_at": "2026-12-26T00:00:00+09:00",
             "source_url": "https://example.test/friend.json",
             "post_count": 1,
@@ -108,7 +108,7 @@ class ValidateTests(unittest.TestCase):
         self.assertEqual(validate.main(), 1)
 
     def test_friend_merged_id_overlap_fails(self):
-        self.root.setup(friend_index={
+        self.root.setup(config={"exclude_friend_overlap": True}, friend_index={
             "fetched_at": "2026-12-26T00:00:00+09:00",
             "source_url": "https://example.test/friend.json",
             "post_count": 1,
@@ -125,6 +125,31 @@ class ValidateTests(unittest.TestCase):
         self._write_feed([sample_post(posted_at="2026-12-25T21:00:00Z")])
         import validate
         self.assertEqual(validate.main(), 1)
+
+    def test_friend_overlap_allowed_and_floor_enforced_by_default(self):
+        self.root.setup(friend_index={
+            "fetched_at": "2026-12-26T00:00:00+09:00",
+            "source_url": "https://example.test/friend.json",
+            "post_count": 1,
+            "ids": ["1000"],
+            "gofile_links": [],
+            "texts": [],
+        })
+        self._write_feed([sample_post()])
+        import validate
+        self.assertEqual(validate.main(), 0)
+        self._write_feed([])
+        self.assertEqual(validate.main(), 1)
+
+    def test_same_link_different_text_is_valid(self):
+        self.root.setup()
+        self._write_feed([
+            sample_post(),
+            sample_post(id="1002", url="https://x.com/alice/status/1002", text_raw="別の本文 https://gofile.io/d/abc", text="別の本文\n\n#gofile",
+                        posted_at="2026-12-25T20:00:00+09:00"),
+        ])
+        import validate
+        self.assertEqual(validate.main(), 0)
 
 
 if __name__ == "__main__":

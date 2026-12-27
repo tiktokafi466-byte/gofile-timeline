@@ -3,7 +3,7 @@ import json
 import os
 
 from common import FEED_FILE, ROOT, _atomic_write, jst_iso
-from decide import collapse_duplicates, drop_friend_overlap, remember_excluded
+from decide import collapse_duplicates, drop_friend_overlap, friend_filter, remember_excluded
 from friend import FriendIndex, load_friend_index
 from textutil import exclusion_reason, format_text, is_foreign, titles_for_links
 
@@ -58,7 +58,21 @@ def apply_retention(st, posts, seen, now, cfg, friend=None):
             seen[pid] = "dropped"
 
     collapse_duplicates(posts, seen)
-    drop_friend_overlap(st, posts, seen, friend)
+    # A post that stands on its own must not also be listed as merged into another post
+    # (for example an id the friend's feed had folded into a post with other links).
+    for pid in list(posts):
+        merged = posts[pid].get("merged_ids")
+        if not merged:
+            continue
+        kept = [str(m) for m in merged if str(m) not in posts]
+        if kept != [str(m) for m in merged]:
+            if kept:
+                posts[pid]["merged_ids"] = kept
+            else:
+                posts[pid].pop("merged_ids", None)
+    collapse_duplicates(posts, seen)
+    if cfg.get("exclude_friend_overlap", False):
+        drop_friend_overlap(st, posts, seen, friend)
 
     def in_feed(pid):
         p = posts[pid]

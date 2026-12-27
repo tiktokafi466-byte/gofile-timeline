@@ -17,7 +17,7 @@ JSON が 1 行出る。`calls` の各要素は `tool` と `arguments` を持つ�
 
 ## Step 2: 並んだ X の呼び出しを実行する
 
-`calls` のすべてについて、印字された `tool` と `arguments` をそのまま使う。最初の呼び出しは通常 `get_users_timeline` で、対象ユーザー id、`max_results: 100`、`exclude: ["retweets"]`、指定の expansions / fields が入っている。続きページでは `pagination_token` が付く。
+`calls` のすべてについて、印字された `tool` と `arguments` をそのまま使う。毎回、`get_users_timeline`（タイムライン）、`search_posts_all` の `sort_order: "relevancy"`（話題）、`sort_order: "recency"`（最新）が並ぶ。検索結果に entities が無いときは、そのあと `get_posts_by_ids` が並ぶ。続きページでは `pagination_token` または `next_token` が付く。
 
 結果はファイルに保存し、どの path がどの `call_id` か覚えておく。
 
@@ -29,7 +29,7 @@ python3 bin/ingest.py C1=<path> C2=<path>
 
 標準出力は次の計画。`"done": false` で `calls` があるときは Step 2 に戻る。`"done": true` ならこの回は終わり。
 
-タイムラインのページが残っているあいだは履歴収集を出さない。タイムラインが終わったあと、残りの枠で `search_posts_all` のアカウント履歴を進める。
+タイムライン・話題・最新のページが残っているあいだは履歴収集を出さない。3 つが終わったあと、残りの枠で `search_posts_all` のアカウント履歴を進める。
 
 ## 確認
 
