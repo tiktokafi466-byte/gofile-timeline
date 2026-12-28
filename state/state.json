@@ -2066,6 +2066,12 @@
     "pages": 2,
     "status": "done"
    },
+   "VincentY9N": {
+    "crawled_at": "2026-12-29T03:55:03+09:00",
+    "feed_posts": 1,
+    "pages": 2,
+    "status": "done"
+   },
    "VitalRavenflo": {
     "crawled_at": "2026-12-28T09:56:07+09:00",
     "feed_posts": 1,
@@ -5683,14 +5689,14 @@
   "observed_at": null,
   "reads_left_minute": null,
   "reads_left_today": null,
-  "used": 282,
+  "used": 296,
   "utc_day": "2026-12-28"
  },
  "errors": [],
  "excluded_counts": {
-  "foreign": 329,
+  "foreign": 332,
   "friend": 92,
-  "minor": 39,
+  "minor": 40,
   "nonconsent": 0,
   "phrase": 0,
   "voyeur": 23
@@ -5714,23 +5720,22 @@
   "by_source": {
    "account": {
     "actions": {
-     "excluded": 1,
      "feed": 1
     },
     "calls": 2,
-    "fetched": 2,
+    "fetched": 1,
     "new": 0
    },
    "latest": {
     "actions": {
-     "excluded": 1,
-     "feed": 44,
-     "no-gofile": 6,
-     "seen": 66
+     "excluded": 4,
+     "feed": 41,
+     "no-gofile": 1,
+     "seen": 62
     },
     "calls": 6,
-    "fetched": 111,
-    "new": 6
+    "fetched": 107,
+    "new": 1
    },
    "timeline": {
     "actions": {},
@@ -5740,22 +5745,22 @@
    },
    "top": {
     "actions": {
-     "feed": 12,
-     "seen": 27
+     "feed": 9,
+     "seen": 28
     },
     "calls": 4,
-    "fetched": 39,
+    "fetched": 37,
     "new": 0
    }
   },
   "closed": true,
-  "id": "20261228T175212Z-66872a",
+  "id": "20261228T185447Z-cd9b8a",
   "latest_done": true,
   "latest_pages": 6,
-  "new_posts": 6,
+  "new_posts": 1,
   "pages": 1,
   "round": 8,
-  "started_at": "2026-12-29T02:52:12+09:00",
+  "started_at": "2026-12-29T03:54:47+09:00",
   "sweep_newest_id": "2137442172031160551",
   "timeline_done": true,
   "top_done": true,
@@ -5764,10 +5769,10 @@
  },
  "search": {
   "latest": {
-   "newest_id": "2137600218803982814",
+   "newest_id": "2137617520672849951",
    "pagination_token": null,
-   "since_id": "2137600218803982814",
-   "sweep_newest_id": "2137600218803982814"
+   "since_id": "2137617520672849951",
+   "sweep_newest_id": "2137617520672849951"
   },
   "top": {
    "pagination_token": null
@@ -5775,12 +5780,6 @@
  },
  "stats": {
   "runs": [
-   {
-    "id": "20261225T190058Z-34abe8",
-    "new_posts": 0,
-    "started_at": "2026-12-26T04:00:58+09:00",
-    "used": 1
-   },
    {
     "id": "20261225T195638Z-f451f6",
     "new_posts": 0,
@@ -7416,6 +7415,48 @@
     "id": "20261228T175212Z-66872a",
     "new_posts": 6,
     "started_at": "2026-12-29T02:52:12+09:00",
+    "used": 14
+   },
+   {
+    "by_source": {
+     "account": {
+      "actions": {
+       "feed": 1
+      },
+      "calls": 2,
+      "fetched": 1,
+      "new": 0
+     },
+     "latest": {
+      "actions": {
+       "excluded": 4,
+       "feed": 41,
+       "no-gofile": 1,
+       "seen": 62
+      },
+      "calls": 6,
+      "fetched": 107,
+      "new": 1
+     },
+     "timeline": {
+      "actions": {},
+      "calls": 1,
+      "fetched": 0,
+      "new": 0
+     },
+     "top": {
+      "actions": {
+       "feed": 9,
+       "seen": 28
+      },
+      "calls": 4,
+      "fetched": 37,
+      "new": 0
+     }
+    },
+    "id": "20261228T185447Z-cd9b8a",
+    "new_posts": 1,
+    "started_at": "2026-12-29T03:54:47+09:00",
     "used": 14
    }
   ]
