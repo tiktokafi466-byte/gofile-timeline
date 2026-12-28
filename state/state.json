@@ -922,7 +922,7 @@
    },
    "IQusdn": {
     "crawled_at": "2026-12-27T19:56:00+09:00",
-    "feed_posts": 129,
+    "feed_posts": 130,
     "pages": 25,
     "status": "done"
    },
@@ -940,7 +940,7 @@
    },
    "Icezh3t": {
     "crawled_at": "2026-12-27T19:56:00+09:00",
-    "feed_posts": 27,
+    "feed_posts": 28,
     "pages": 25,
     "status": "done"
    },
@@ -3826,7 +3826,7 @@
    },
    "maribeth43179": {
     "crawled_at": "2026-12-28T11:00:59+09:00",
-    "feed_posts": 1,
+    "feed_posts": 2,
     "pages": 4,
     "status": "done"
    },
@@ -4366,7 +4366,7 @@
    },
    "pien3339": {
     "crawled_at": "2026-12-28T02:56:44+09:00",
-    "feed_posts": 4,
+    "feed_posts": 5,
     "pages": 12,
     "status": "done"
    },
@@ -5335,12 +5335,12 @@
   "observed_at": null,
   "reads_left_minute": null,
   "reads_left_today": null,
-  "used": 90,
+  "used": 101,
   "utc_day": "2026-12-28"
  },
  "errors": [],
  "excluded_counts": {
-  "foreign": 242,
+  "foreign": 246,
   "friend": 92,
   "minor": 30,
   "nonconsent": 0,
@@ -5361,29 +5361,18 @@
  "lookup_queue": [],
  "pending": {},
  "run": {
-  "account_calls": 2,
+  "account_calls": 0,
   "allowance": 40,
   "by_source": {
-   "account": {
-    "actions": {
-     "feed": 1,
-     "merged": 1,
-     "seen": 1
-    },
-    "calls": 2,
-    "fetched": 3,
-    "new": 0
-   },
    "latest": {
     "actions": {
-     "excluded": 7,
-     "feed": 80,
-     "merged": 1,
-     "seen": 47
+     "excluded": 4,
+     "feed": 63,
+     "seen": 51
     },
     "calls": 6,
-    "fetched": 135,
-    "new": 7
+    "fetched": 118,
+    "new": 4
    },
    "timeline": {
     "actions": {},
@@ -5393,36 +5382,34 @@
    },
    "top": {
     "actions": {
-     "excluded": 2,
-     "feed": 3,
-     "no-gofile": 1,
-     "seen": 39
+     "feed": 5,
+     "seen": 40
     },
     "calls": 4,
-    "fetched": 44,
+    "fetched": 45,
     "new": 0
    }
   },
   "closed": true,
-  "id": "20261228T035806Z-615648",
+  "id": "20261228T045354Z-fdc900",
   "latest_done": true,
   "latest_pages": 6,
-  "new_posts": 7,
+  "new_posts": 4,
   "pages": 1,
-  "round": 8,
-  "started_at": "2026-12-28T12:58:06+09:00",
+  "round": 6,
+  "started_at": "2026-12-28T13:53:54+09:00",
   "sweep_newest_id": "2137197308982739288",
   "timeline_done": true,
   "top_done": true,
   "top_pages": 4,
-  "used": 14
+  "used": 11
  },
  "search": {
   "latest": {
-   "newest_id": "2137397558716600631",
+   "newest_id": "2137409430685884441",
    "pagination_token": null,
-   "since_id": "2137397558716600631",
-   "sweep_newest_id": "2137397558716600631"
+   "since_id": "2137409430685884441",
+   "sweep_newest_id": "2137409430685884441"
   },
   "top": {
    "pagination_token": null
@@ -6508,6 +6495,39 @@
     "new_posts": 7,
     "started_at": "2026-12-28T12:58:06+09:00",
     "used": 14
+   },
+   {
+    "by_source": {
+     "latest": {
+      "actions": {
+       "excluded": 4,
+       "feed": 63,
+       "seen": 51
+      },
+      "calls": 6,
+      "fetched": 118,
+      "new": 4
+     },
+     "timeline": {
+      "actions": {},
+      "calls": 1,
+      "fetched": 0,
+      "new": 0
+     },
+     "top": {
+      "actions": {
+       "feed": 5,
+       "seen": 40
+      },
+      "calls": 4,
+      "fetched": 45,
+      "new": 0
+     }
+    },
+    "id": "20261228T045354Z-fdc900",
+    "new_posts": 4,
+    "started_at": "2026-12-28T13:53:54+09:00",
+    "used": 11
    }
   ]
  },
