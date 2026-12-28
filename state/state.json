@@ -4346,6 +4346,12 @@
     "pages": 4,
     "status": "done"
    },
+   "msh1an": {
+    "crawled_at": "2026-12-29T05:56:57+09:00",
+    "feed_posts": 6,
+    "pages": 2,
+    "status": "done"
+   },
    "mtptyg": {
     "crawled_at": "2026-12-28T11:00:59+09:00",
     "feed_posts": 1,
@@ -4414,7 +4420,7 @@
    },
    "nekoneko295311": {
     "crawled_at": "2026-12-27T19:56:00+09:00",
-    "feed_posts": 59,
+    "feed_posts": 60,
     "pages": 25,
     "status": "done"
    },
@@ -5689,12 +5695,12 @@
   "observed_at": null,
   "reads_left_minute": null,
   "reads_left_today": null,
-  "used": 307,
+  "used": 320,
   "utc_day": "2026-12-28"
  },
  "errors": [],
  "excluded_counts": {
-  "foreign": 336,
+  "foreign": 339,
   "friend": 92,
   "minor": 40,
   "nonconsent": 0,
@@ -5715,18 +5721,26 @@
  "lookup_queue": [],
  "pending": {},
  "run": {
-  "account_calls": 0,
+  "account_calls": 2,
   "allowance": 40,
   "by_source": {
+   "account": {
+    "actions": {
+     "feed": 6
+    },
+    "calls": 2,
+    "fetched": 6,
+    "new": 5
+   },
    "latest": {
     "actions": {
-     "excluded": 4,
-     "feed": 39,
-     "seen": 64
+     "excluded": 3,
+     "feed": 36,
+     "seen": 63
     },
     "calls": 6,
-    "fetched": 107,
-    "new": 5
+    "fetched": 102,
+    "new": 2
    },
    "timeline": {
     "actions": {},
@@ -5737,33 +5751,33 @@
    "top": {
     "actions": {
      "feed": 10,
-     "seen": 28
+     "seen": 26
     },
     "calls": 4,
-    "fetched": 38,
+    "fetched": 36,
     "new": 0
    }
   },
   "closed": true,
-  "id": "20261228T195952Z-32b313",
+  "id": "20261228T205642Z-425f6b",
   "latest_done": true,
   "latest_pages": 6,
-  "new_posts": 5,
+  "new_posts": 7,
   "pages": 1,
-  "round": 6,
-  "started_at": "2026-12-29T04:59:52+09:00",
+  "round": 8,
+  "started_at": "2026-12-29T05:56:42+09:00",
   "sweep_newest_id": "2137442172031160551",
   "timeline_done": true,
   "top_done": true,
   "top_pages": 4,
-  "used": 11
+  "used": 13
  },
  "search": {
   "latest": {
-   "newest_id": "2137637049654247867",
+   "newest_id": "2137653344026112083",
    "pagination_token": null,
-   "since_id": "2137637049654247867",
-   "sweep_newest_id": "2137637049654247867"
+   "since_id": "2137653344026112083",
+   "sweep_newest_id": "2137653344026112083"
   },
   "top": {
    "pagination_token": null
@@ -5771,12 +5785,6 @@
  },
  "stats": {
   "runs": [
-   {
-    "id": "20261225T205836Z-68ebed",
-    "new_posts": 0,
-    "started_at": "2026-12-26T05:58:36+09:00",
-    "used": 1
-   },
    {
     "id": "20261225T215402Z-47e7b1",
     "new_posts": 0,
@@ -7476,6 +7484,47 @@
     "new_posts": 5,
     "started_at": "2026-12-29T04:59:52+09:00",
     "used": 11
+   },
+   {
+    "by_source": {
+     "account": {
+      "actions": {
+       "feed": 6
+      },
+      "calls": 2,
+      "fetched": 6,
+      "new": 5
+     },
+     "latest": {
+      "actions": {
+       "excluded": 3,
+       "feed": 36,
+       "seen": 63
+      },
+      "calls": 6,
+      "fetched": 102,
+      "new": 2
+     },
+     "timeline": {
+      "actions": {},
+      "calls": 1,
+      "fetched": 0,
+      "new": 0
+     },
+     "top": {
+      "actions": {
+       "feed": 10,
+       "seen": 26
+      },
+      "calls": 4,
+      "fetched": 36,
+      "new": 0
+     }
+    },
+    "id": "20261228T205642Z-425f6b",
+    "new_posts": 7,
+    "started_at": "2026-12-29T05:56:42+09:00",
+    "used": 13
    }
   ]
  },
