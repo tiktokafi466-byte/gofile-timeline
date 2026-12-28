@@ -982,7 +982,7 @@
    },
    "IQusdn": {
     "crawled_at": "2026-12-27T19:56:00+09:00",
-    "feed_posts": 148,
+    "feed_posts": 153,
     "pages": 25,
     "status": "done"
    },
@@ -5689,12 +5689,12 @@
   "observed_at": null,
   "reads_left_minute": null,
   "reads_left_today": null,
-  "used": 296,
+  "used": 307,
   "utc_day": "2026-12-28"
  },
  "errors": [],
  "excluded_counts": {
-  "foreign": 332,
+  "foreign": 336,
   "friend": 92,
   "minor": 40,
   "nonconsent": 0,
@@ -5715,27 +5715,18 @@
  "lookup_queue": [],
  "pending": {},
  "run": {
-  "account_calls": 2,
+  "account_calls": 0,
   "allowance": 40,
   "by_source": {
-   "account": {
-    "actions": {
-     "feed": 1
-    },
-    "calls": 2,
-    "fetched": 1,
-    "new": 0
-   },
    "latest": {
     "actions": {
      "excluded": 4,
-     "feed": 41,
-     "no-gofile": 1,
-     "seen": 62
+     "feed": 39,
+     "seen": 64
     },
     "calls": 6,
     "fetched": 107,
-    "new": 1
+    "new": 5
    },
    "timeline": {
     "actions": {},
@@ -5745,34 +5736,34 @@
    },
    "top": {
     "actions": {
-     "feed": 9,
+     "feed": 10,
      "seen": 28
     },
     "calls": 4,
-    "fetched": 37,
+    "fetched": 38,
     "new": 0
    }
   },
   "closed": true,
-  "id": "20261228T185447Z-cd9b8a",
+  "id": "20261228T195952Z-32b313",
   "latest_done": true,
   "latest_pages": 6,
-  "new_posts": 1,
+  "new_posts": 5,
   "pages": 1,
-  "round": 8,
-  "started_at": "2026-12-29T03:54:47+09:00",
+  "round": 6,
+  "started_at": "2026-12-29T04:59:52+09:00",
   "sweep_newest_id": "2137442172031160551",
   "timeline_done": true,
   "top_done": true,
   "top_pages": 4,
-  "used": 14
+  "used": 11
  },
  "search": {
   "latest": {
-   "newest_id": "2137617520672849951",
+   "newest_id": "2137637049654247867",
    "pagination_token": null,
-   "since_id": "2137617520672849951",
-   "sweep_newest_id": "2137617520672849951"
+   "since_id": "2137637049654247867",
+   "sweep_newest_id": "2137637049654247867"
   },
   "top": {
    "pagination_token": null
@@ -5780,12 +5771,6 @@
  },
  "stats": {
   "runs": [
-   {
-    "id": "20261225T195638Z-f451f6",
-    "new_posts": 0,
-    "started_at": "2026-12-26T04:56:38+09:00",
-    "used": 1
-   },
    {
     "id": "20261225T205836Z-68ebed",
     "new_posts": 0,
@@ -7458,6 +7443,39 @@
     "new_posts": 1,
     "started_at": "2026-12-29T03:54:47+09:00",
     "used": 14
+   },
+   {
+    "by_source": {
+     "latest": {
+      "actions": {
+       "excluded": 4,
+       "feed": 39,
+       "seen": 64
+      },
+      "calls": 6,
+      "fetched": 107,
+      "new": 5
+     },
+     "timeline": {
+      "actions": {},
+      "calls": 1,
+      "fetched": 0,
+      "new": 0
+     },
+     "top": {
+      "actions": {
+       "feed": 10,
+       "seen": 28
+      },
+      "calls": 4,
+      "fetched": 38,
+      "new": 0
+     }
+    },
+    "id": "20261228T195952Z-32b313",
+    "new_posts": 5,
+    "started_at": "2026-12-29T04:59:52+09:00",
+    "used": 11
    }
   ]
  },
