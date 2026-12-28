@@ -146,6 +146,12 @@
     "pages": 11,
     "status": "done"
    },
+   "4wyue": {
+    "crawled_at": "2026-12-29T06:57:44+09:00",
+    "feed_posts": 5,
+    "pages": 2,
+    "status": "done"
+   },
    "59Nays": {
     "crawled_at": "2026-12-28T00:00:43+09:00",
     "feed_posts": 5,
@@ -516,6 +522,12 @@
     "crawled_at": "2026-12-28T00:00:43+09:00",
     "feed_posts": 5,
     "pages": 14,
+    "status": "done"
+   },
+   "CarleySutton4": {
+    "crawled_at": "2026-12-29T06:57:44+09:00",
+    "feed_posts": 1,
+    "pages": 2,
     "status": "done"
    },
    "CarlosAlb565": {
@@ -982,7 +994,7 @@
    },
    "IQusdn": {
     "crawled_at": "2026-12-27T19:56:00+09:00",
-    "feed_posts": 153,
+    "feed_posts": 158,
     "pages": 25,
     "status": "done"
    },
@@ -1186,7 +1198,7 @@
    },
    "JoelDixon542797": {
     "crawled_at": "2026-12-28T09:54:40+09:00",
-    "feed_posts": 1,
+    "feed_posts": 2,
     "pages": 6,
     "status": "done"
    },
@@ -2578,7 +2590,7 @@
    },
    "cardito77": {
     "crawled_at": "2026-12-29T01:53:25+09:00",
-    "feed_posts": 1,
+    "feed_posts": 2,
     "pages": 2,
     "status": "done"
    },
@@ -5695,12 +5707,12 @@
   "observed_at": null,
   "reads_left_minute": null,
   "reads_left_today": null,
-  "used": 320,
+  "used": 334,
   "utc_day": "2026-12-28"
  },
  "errors": [],
  "excluded_counts": {
-  "foreign": 339,
+  "foreign": 340,
   "friend": 92,
   "minor": 40,
   "nonconsent": 0,
@@ -5726,21 +5738,22 @@
   "by_source": {
    "account": {
     "actions": {
-     "feed": 6
+     "feed": 6,
+     "seen": 11
     },
     "calls": 2,
-    "fetched": 6,
-    "new": 5
+    "fetched": 17,
+    "new": 0
    },
    "latest": {
     "actions": {
-     "excluded": 3,
-     "feed": 36,
-     "seen": 63
+     "feed": 46,
+     "no-gofile": 13,
+     "seen": 67
     },
     "calls": 6,
-    "fetched": 102,
-    "new": 2
+    "fetched": 113,
+    "new": 13
    },
    "timeline": {
     "actions": {},
@@ -5750,34 +5763,35 @@
    },
    "top": {
     "actions": {
-     "feed": 10,
-     "seen": 26
+     "excluded": 1,
+     "feed": 9,
+     "seen": 28
     },
     "calls": 4,
-    "fetched": 36,
+    "fetched": 38,
     "new": 0
    }
   },
   "closed": true,
-  "id": "20261228T205642Z-425f6b",
+  "id": "20261228T215712Z-61875a",
   "latest_done": true,
   "latest_pages": 6,
-  "new_posts": 7,
+  "new_posts": 13,
   "pages": 1,
   "round": 8,
-  "started_at": "2026-12-29T05:56:42+09:00",
+  "started_at": "2026-12-29T06:57:12+09:00",
   "sweep_newest_id": "2137442172031160551",
   "timeline_done": true,
   "top_done": true,
   "top_pages": 4,
-  "used": 13
+  "used": 14
  },
  "search": {
   "latest": {
-   "newest_id": "2137653344026112083",
+   "newest_id": "2137668121947443572",
    "pagination_token": null,
-   "since_id": "2137653344026112083",
-   "sweep_newest_id": "2137653344026112083"
+   "since_id": "2137668121947443572",
+   "sweep_newest_id": "2137668121947443572"
   },
   "top": {
    "pagination_token": null
@@ -5785,12 +5799,6 @@
  },
  "stats": {
   "runs": [
-   {
-    "id": "20261225T215402Z-47e7b1",
-    "new_posts": 0,
-    "started_at": "2026-12-26T06:54:02+09:00",
-    "used": 1
-   },
    {
     "id": "20261225T225610Z-b4f8ce",
     "new_posts": 0,
@@ -7525,6 +7533,49 @@
     "new_posts": 7,
     "started_at": "2026-12-29T05:56:42+09:00",
     "used": 13
+   },
+   {
+    "by_source": {
+     "account": {
+      "actions": {
+       "feed": 6,
+       "seen": 11
+      },
+      "calls": 2,
+      "fetched": 17,
+      "new": 0
+     },
+     "latest": {
+      "actions": {
+       "feed": 46,
+       "no-gofile": 13,
+       "seen": 67
+      },
+      "calls": 6,
+      "fetched": 113,
+      "new": 13
+     },
+     "timeline": {
+      "actions": {},
+      "calls": 1,
+      "fetched": 0,
+      "new": 0
+     },
+     "top": {
+      "actions": {
+       "excluded": 1,
+       "feed": 9,
+       "seen": 28
+      },
+      "calls": 4,
+      "fetched": 38,
+      "new": 0
+     }
+    },
+    "id": "20261228T215712Z-61875a",
+    "new_posts": 13,
+    "started_at": "2026-12-29T06:57:12+09:00",
+    "used": 14
    }
   ]
  },
