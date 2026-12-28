@@ -212,6 +212,12 @@
     "pages": 6,
     "status": "done"
    },
+   "AboodAlsallal": {
+    "crawled_at": "2026-12-29T01:53:25+09:00",
+    "feed_posts": 1,
+    "pages": 2,
+    "status": "done"
+   },
    "AdamiGraz": {
     "crawled_at": "2026-12-28T00:00:43+09:00",
     "feed_posts": 8,
@@ -1522,7 +1528,7 @@
    },
    "Mehmet28841191": {
     "crawled_at": "2026-12-27T19:56:00+09:00",
-    "feed_posts": 11,
+    "feed_posts": 12,
     "pages": 25,
     "status": "done"
    },
@@ -2564,6 +2570,12 @@
     "pages": 15,
     "status": "done"
    },
+   "cardito77": {
+    "crawled_at": "2026-12-29T01:53:25+09:00",
+    "feed_posts": 1,
+    "pages": 2,
+    "status": "done"
+   },
    "carmelogiusnuce": {
     "crawled_at": "2026-12-28T04:00:36+09:00",
     "feed_posts": 6,
@@ -3094,7 +3106,7 @@
    },
    "fsdeshophia": {
     "crawled_at": "2026-12-27T22:58:33+09:00",
-    "feed_posts": 7,
+    "feed_posts": 8,
     "pages": 18,
     "status": "done"
    },
@@ -5665,14 +5677,14 @@
   "observed_at": null,
   "reads_left_minute": null,
   "reads_left_today": null,
-  "used": 254,
+  "used": 268,
   "utc_day": "2026-12-28"
  },
  "errors": [],
  "excluded_counts": {
-  "foreign": 326,
+  "foreign": 328,
   "friend": 92,
-  "minor": 35,
+  "minor": 38,
   "nonconsent": 0,
   "phrase": 0,
   "voyeur": 23
@@ -5696,22 +5708,23 @@
   "by_source": {
    "account": {
     "actions": {
-     "feed": 11
+     "feed": 2
     },
     "calls": 2,
-    "fetched": 11,
+    "fetched": 2,
     "new": 0
    },
    "latest": {
     "actions": {
      "excluded": 5,
-     "feed": 50,
-     "no-gofile": 13,
-     "seen": 62
+     "feed": 43,
+     "merged": 7,
+     "no-gofile": 11,
+     "seen": 64
     },
     "calls": 6,
-    "fetched": 117,
-    "new": 13
+    "fetched": 120,
+    "new": 3
    },
    "timeline": {
     "actions": {},
@@ -5721,23 +5734,23 @@
    },
    "top": {
     "actions": {
-     "excluded": 1,
-     "feed": 10,
-     "seen": 29
+     "feed": 11,
+     "no-gofile": 1,
+     "seen": 28
     },
     "calls": 4,
-    "fetched": 40,
-    "new": 5
+    "fetched": 39,
+    "new": 1
    }
   },
   "closed": true,
-  "id": "20261228T160111Z-737974",
+  "id": "20261228T165305Z-6451a8",
   "latest_done": true,
   "latest_pages": 6,
-  "new_posts": 18,
+  "new_posts": 4,
   "pages": 1,
   "round": 8,
-  "started_at": "2026-12-29T01:01:11+09:00",
+  "started_at": "2026-12-29T01:53:05+09:00",
   "sweep_newest_id": "2137442172031160551",
   "timeline_done": true,
   "top_done": true,
@@ -5746,10 +5759,10 @@
  },
  "search": {
   "latest": {
-   "newest_id": "2137578912913994140",
+   "newest_id": "2137591959904747924",
    "pagination_token": null,
-   "since_id": "2137578912913994140",
-   "sweep_newest_id": "2137578912913994140"
+   "since_id": "2137591959904747924",
+   "sweep_newest_id": "2137591959904747924"
   },
   "top": {
    "pagination_token": null
@@ -5757,12 +5770,6 @@
  },
  "stats": {
   "runs": [
-   {
-    "id": "20261225T172300Z-61e5d0",
-    "new_posts": 46,
-    "started_at": "2026-12-26T02:23:00+09:00",
-    "used": 11
-   },
    {
     "id": "20261225T175931Z-bf5b73",
     "new_posts": 0,
@@ -7323,6 +7330,50 @@
     "id": "20261228T160111Z-737974",
     "new_posts": 18,
     "started_at": "2026-12-29T01:01:11+09:00",
+    "used": 14
+   },
+   {
+    "by_source": {
+     "account": {
+      "actions": {
+       "feed": 2
+      },
+      "calls": 2,
+      "fetched": 2,
+      "new": 0
+     },
+     "latest": {
+      "actions": {
+       "excluded": 5,
+       "feed": 43,
+       "merged": 7,
+       "no-gofile": 11,
+       "seen": 64
+      },
+      "calls": 6,
+      "fetched": 120,
+      "new": 3
+     },
+     "timeline": {
+      "actions": {},
+      "calls": 1,
+      "fetched": 0,
+      "new": 0
+     },
+     "top": {
+      "actions": {
+       "feed": 11,
+       "no-gofile": 1,
+       "seen": 28
+      },
+      "calls": 4,
+      "fetched": 39,
+      "new": 1
+     }
+    },
+    "id": "20261228T165305Z-6451a8",
+    "new_posts": 4,
+    "started_at": "2026-12-29T01:53:05+09:00",
     "used": 14
    }
   ]
