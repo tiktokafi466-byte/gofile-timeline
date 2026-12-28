@@ -272,6 +272,12 @@
     "pages": 6,
     "status": "done"
    },
+   "Amy80379215": {
+    "crawled_at": "2026-12-28T14:58:12+09:00",
+    "feed_posts": 1,
+    "pages": 2,
+    "status": "done"
+   },
    "Anajulia088Ana": {
     "crawled_at": "2026-12-28T00:00:43+09:00",
     "feed_posts": 6,
@@ -922,7 +928,7 @@
    },
    "IQusdn": {
     "crawled_at": "2026-12-27T19:56:00+09:00",
-    "feed_posts": 130,
+    "feed_posts": 134,
     "pages": 25,
     "status": "done"
    },
@@ -1330,7 +1336,7 @@
    },
    "MH_Prix007": {
     "crawled_at": "2026-12-28T09:56:07+09:00",
-    "feed_posts": 1,
+    "feed_posts": 2,
     "pages": 6,
     "status": "done"
    },
@@ -2260,7 +2266,7 @@
    },
    "beeeshan": {
     "crawled_at": "2026-12-27T19:56:00+09:00",
-    "feed_posts": 14,
+    "feed_posts": 15,
     "pages": 25,
     "status": "done"
    },
@@ -4970,6 +4976,12 @@
     "pages": 5,
     "status": "done"
    },
+   "tierra70500": {
+    "crawled_at": "2026-12-28T14:58:12+09:00",
+    "feed_posts": 1,
+    "pages": 2,
+    "status": "done"
+   },
    "tigers25_kkk": {
     "crawled_at": "2026-12-28T05:01:16+09:00",
     "feed_posts": 3,
@@ -5335,17 +5347,17 @@
   "observed_at": null,
   "reads_left_minute": null,
   "reads_left_today": null,
-  "used": 101,
+  "used": 115,
   "utc_day": "2026-12-28"
  },
  "errors": [],
  "excluded_counts": {
-  "foreign": 246,
+  "foreign": 252,
   "friend": 92,
   "minor": 30,
   "nonconsent": 0,
   "phrase": 0,
-  "voyeur": 21
+  "voyeur": 22
  },
  "friend_import": {
   "added": 3042,
@@ -5361,18 +5373,26 @@
  "lookup_queue": [],
  "pending": {},
  "run": {
-  "account_calls": 0,
+  "account_calls": 2,
   "allowance": 40,
   "by_source": {
+   "account": {
+    "actions": {
+     "feed": 2
+    },
+    "calls": 2,
+    "fetched": 2,
+    "new": 0
+   },
    "latest": {
     "actions": {
-     "excluded": 4,
-     "feed": 63,
-     "seen": 51
+     "excluded": 5,
+     "feed": 64,
+     "seen": 55
     },
     "calls": 6,
-    "fetched": 118,
-    "new": 4
+    "fetched": 124,
+    "new": 8
    },
    "timeline": {
     "actions": {},
@@ -5382,8 +5402,10 @@
    },
    "top": {
     "actions": {
-     "feed": 5,
-     "seen": 40
+     "excluded": 2,
+     "feed": 6,
+     "no-gofile": 2,
+     "seen": 37
     },
     "calls": 4,
     "fetched": 45,
@@ -5391,25 +5413,25 @@
    }
   },
   "closed": true,
-  "id": "20261228T045354Z-fdc900",
+  "id": "20261228T055754Z-1aff34",
   "latest_done": true,
   "latest_pages": 6,
-  "new_posts": 4,
+  "new_posts": 8,
   "pages": 1,
-  "round": 6,
-  "started_at": "2026-12-28T13:53:54+09:00",
+  "round": 8,
+  "started_at": "2026-12-28T14:57:54+09:00",
   "sweep_newest_id": "2137197308982739288",
   "timeline_done": true,
   "top_done": true,
   "top_pages": 4,
-  "used": 11
+  "used": 14
  },
  "search": {
   "latest": {
-   "newest_id": "2137409430685884441",
+   "newest_id": "2137426504208597355",
    "pagination_token": null,
-   "since_id": "2137409430685884441",
-   "sweep_newest_id": "2137409430685884441"
+   "since_id": "2137426504208597355",
+   "sweep_newest_id": "2137426504208597355"
   },
   "top": {
    "pagination_token": null
@@ -6528,6 +6550,49 @@
     "new_posts": 4,
     "started_at": "2026-12-28T13:53:54+09:00",
     "used": 11
+   },
+   {
+    "by_source": {
+     "account": {
+      "actions": {
+       "feed": 2
+      },
+      "calls": 2,
+      "fetched": 2,
+      "new": 0
+     },
+     "latest": {
+      "actions": {
+       "excluded": 5,
+       "feed": 64,
+       "seen": 55
+      },
+      "calls": 6,
+      "fetched": 124,
+      "new": 8
+     },
+     "timeline": {
+      "actions": {},
+      "calls": 1,
+      "fetched": 0,
+      "new": 0
+     },
+     "top": {
+      "actions": {
+       "excluded": 2,
+       "feed": 6,
+       "no-gofile": 2,
+       "seen": 37
+      },
+      "calls": 4,
+      "fetched": 45,
+      "new": 0
+     }
+    },
+    "id": "20261228T055754Z-1aff34",
+    "new_posts": 8,
+    "started_at": "2026-12-28T14:57:54+09:00",
+    "used": 14
    }
   ]
  },
