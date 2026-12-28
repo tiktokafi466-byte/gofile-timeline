@@ -3056,6 +3056,12 @@
     "pages": 5,
     "status": "done"
    },
+   "gdjawg": {
+    "crawled_at": "2026-12-28T19:59:56+09:00",
+    "feed_posts": 4,
+    "pages": 2,
+    "status": "done"
+   },
    "geisadevian": {
     "crawled_at": "2026-12-28T09:56:31+09:00",
     "feed_posts": 1,
@@ -4762,7 +4768,7 @@
    },
    "sakuraiyuki33": {
     "crawled_at": "2026-12-28T07:56:14+09:00",
-    "feed_posts": 15,
+    "feed_posts": 16,
     "pages": 19,
     "status": "done"
    },
@@ -5467,14 +5473,14 @@
   "observed_at": null,
   "reads_left_minute": null,
   "reads_left_today": null,
-  "used": 171,
+  "used": 185,
   "utc_day": "2026-12-28"
  },
  "errors": [],
  "excluded_counts": {
-  "foreign": 269,
+  "foreign": 276,
   "friend": 92,
-  "minor": 31,
+  "minor": 32,
   "nonconsent": 0,
   "phrase": 0,
   "voyeur": 22
@@ -5498,21 +5504,21 @@
   "by_source": {
    "account": {
     "actions": {
-     "feed": 2
+     "feed": 4
     },
     "calls": 2,
-    "fetched": 2,
-    "new": 0
+    "fetched": 4,
+    "new": 3
    },
    "latest": {
     "actions": {
-     "excluded": 4,
-     "feed": 69,
-     "seen": 42
+     "excluded": 6,
+     "feed": 56,
+     "seen": 38
     },
     "calls": 6,
-    "fetched": 115,
-    "new": 9
+    "fetched": 100,
+    "new": 2
    },
    "timeline": {
     "actions": {},
@@ -5522,34 +5528,36 @@
    },
    "top": {
     "actions": {
+     "excluded": 2,
      "feed": 6,
-     "seen": 36
+     "no-gofile": 1,
+     "seen": 27
     },
     "calls": 4,
-    "fetched": 42,
-    "new": 0
+    "fetched": 35,
+    "new": 1
    }
   },
   "closed": true,
-  "id": "20261228T095804Z-8b508e",
+  "id": "20261228T105938Z-3d29bc",
   "latest_done": true,
   "latest_pages": 6,
-  "new_posts": 9,
+  "new_posts": 6,
   "pages": 1,
   "round": 8,
-  "started_at": "2026-12-28T18:58:04+09:00",
+  "started_at": "2026-12-28T19:59:38+09:00",
   "sweep_newest_id": "2137442172031160551",
   "timeline_done": true,
   "top_done": true,
   "top_pages": 4,
-  "used": 13
+  "used": 14
  },
  "search": {
   "latest": {
-   "newest_id": "2137485758739124258",
+   "newest_id": "2137502746756702688",
    "pagination_token": null,
-   "since_id": "2137485758739124258",
-   "sweep_newest_id": "2137485758739124258"
+   "since_id": "2137502746756702688",
+   "sweep_newest_id": "2137502746756702688"
   },
   "top": {
    "pagination_token": null
@@ -6887,6 +6895,49 @@
     "new_posts": 9,
     "started_at": "2026-12-28T18:58:04+09:00",
     "used": 13
+   },
+   {
+    "by_source": {
+     "account": {
+      "actions": {
+       "feed": 4
+      },
+      "calls": 2,
+      "fetched": 4,
+      "new": 3
+     },
+     "latest": {
+      "actions": {
+       "excluded": 6,
+       "feed": 56,
+       "seen": 38
+      },
+      "calls": 6,
+      "fetched": 100,
+      "new": 2
+     },
+     "timeline": {
+      "actions": {},
+      "calls": 1,
+      "fetched": 0,
+      "new": 0
+     },
+     "top": {
+      "actions": {
+       "excluded": 2,
+       "feed": 6,
+       "no-gofile": 1,
+       "seen": 27
+      },
+      "calls": 4,
+      "fetched": 35,
+      "new": 1
+     }
+    },
+    "id": "20261228T105938Z-3d29bc",
+    "new_posts": 6,
+    "started_at": "2026-12-28T19:59:38+09:00",
+    "used": 14
    }
   ]
  },
