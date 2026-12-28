@@ -370,7 +370,7 @@
    },
    "B_B__T": {
     "crawled_at": "2026-12-27T20:58:40+09:00",
-    "feed_posts": 39,
+    "feed_posts": 40,
     "pages": 23,
     "status": "done"
    },
@@ -606,6 +606,12 @@
     "crawled_at": "2026-12-28T00:00:43+09:00",
     "feed_posts": 5,
     "pages": 14,
+    "status": "done"
+   },
+   "DeylaniPusz2": {
+    "crawled_at": "2026-12-28T20:52:48+09:00",
+    "feed_posts": 1,
+    "pages": 2,
     "status": "done"
    },
    "Diawolezza": {
@@ -940,7 +946,7 @@
    },
    "IQusdn": {
     "crawled_at": "2026-12-27T19:56:00+09:00",
-    "feed_posts": 138,
+    "feed_posts": 143,
     "pages": 25,
     "status": "done"
    },
@@ -1504,7 +1510,7 @@
    },
    "Motikha34587379": {
     "crawled_at": "2026-12-28T05:01:16+09:00",
-    "feed_posts": 2,
+    "feed_posts": 3,
     "pages": 11,
     "status": "done"
    },
@@ -2136,6 +2142,12 @@
     "crawled_at": "2026-12-28T05:58:20+09:00",
     "feed_posts": 2,
     "pages": 10,
+    "status": "done"
+   },
+   "andinlinaba": {
+    "crawled_at": "2026-12-28T20:52:48+09:00",
+    "feed_posts": 1,
+    "pages": 2,
     "status": "done"
    },
    "andjelafilipova": {
@@ -3114,6 +3126,12 @@
     "crawled_at": "2026-12-28T15:58:04+09:00",
     "feed_posts": 1,
     "pages": 3,
+    "status": "done"
+   },
+   "gofiletoriyama": {
+    "crawled_at": "2026-12-28T20:52:48+09:00",
+    "feed_posts": 1,
+    "pages": 2,
     "status": "done"
    },
    "gono_kotkat_165": {
@@ -4988,6 +5006,12 @@
     "pages": 5,
     "status": "done"
    },
+   "stephprincessdv": {
+    "crawled_at": "2026-12-28T20:52:48+09:00",
+    "feed_posts": 1,
+    "pages": 2,
+    "status": "done"
+   },
    "styloriental": {
     "crawled_at": "2026-12-28T07:56:14+09:00",
     "feed_posts": 2,
@@ -5046,6 +5070,12 @@
     "crawled_at": "2026-12-28T00:59:56+09:00",
     "feed_posts": 6,
     "pages": 15,
+    "status": "done"
+   },
+   "tardieuemilie1": {
+    "crawled_at": "2026-12-28T20:52:48+09:00",
+    "feed_posts": 1,
+    "pages": 2,
     "status": "done"
    },
    "tashia27505": {
@@ -5473,14 +5503,14 @@
   "observed_at": null,
   "reads_left_minute": null,
   "reads_left_today": null,
-  "used": 185,
+  "used": 198,
   "utc_day": "2026-12-28"
  },
  "errors": [],
  "excluded_counts": {
-  "foreign": 276,
+  "foreign": 280,
   "friend": 92,
-  "minor": 32,
+  "minor": 33,
   "nonconsent": 0,
   "phrase": 0,
   "voyeur": 22
@@ -5504,21 +5534,21 @@
   "by_source": {
    "account": {
     "actions": {
-     "feed": 4
+     "feed": 5
     },
     "calls": 2,
-    "fetched": 4,
-    "new": 3
+    "fetched": 5,
+    "new": 0
    },
    "latest": {
     "actions": {
-     "excluded": 6,
-     "feed": 56,
-     "seen": 38
+     "excluded": 5,
+     "feed": 63,
+     "seen": 39
     },
     "calls": 6,
-    "fetched": 100,
-    "new": 2
+    "fetched": 107,
+    "new": 10
    },
    "timeline": {
     "actions": {},
@@ -5528,36 +5558,34 @@
    },
    "top": {
     "actions": {
-     "excluded": 2,
-     "feed": 6,
-     "no-gofile": 1,
-     "seen": 27
+     "feed": 8,
+     "seen": 26
     },
     "calls": 4,
-    "fetched": 35,
-    "new": 1
+    "fetched": 34,
+    "new": 2
    }
   },
   "closed": true,
-  "id": "20261228T105938Z-3d29bc",
+  "id": "20261228T115231Z-6d4654",
   "latest_done": true,
   "latest_pages": 6,
-  "new_posts": 6,
+  "new_posts": 12,
   "pages": 1,
   "round": 8,
-  "started_at": "2026-12-28T19:59:38+09:00",
+  "started_at": "2026-12-28T20:52:31+09:00",
   "sweep_newest_id": "2137442172031160551",
   "timeline_done": true,
   "top_done": true,
   "top_pages": 4,
-  "used": 14
+  "used": 13
  },
  "search": {
   "latest": {
-   "newest_id": "2137502746756702688",
+   "newest_id": "2137516165463453962",
    "pagination_token": null,
-   "since_id": "2137502746756702688",
-   "sweep_newest_id": "2137502746756702688"
+   "since_id": "2137516165463453962",
+   "sweep_newest_id": "2137516165463453962"
   },
   "top": {
    "pagination_token": null
@@ -6938,6 +6966,47 @@
     "new_posts": 6,
     "started_at": "2026-12-28T19:59:38+09:00",
     "used": 14
+   },
+   {
+    "by_source": {
+     "account": {
+      "actions": {
+       "feed": 5
+      },
+      "calls": 2,
+      "fetched": 5,
+      "new": 0
+     },
+     "latest": {
+      "actions": {
+       "excluded": 5,
+       "feed": 63,
+       "seen": 39
+      },
+      "calls": 6,
+      "fetched": 107,
+      "new": 10
+     },
+     "timeline": {
+      "actions": {},
+      "calls": 1,
+      "fetched": 0,
+      "new": 0
+     },
+     "top": {
+      "actions": {
+       "feed": 8,
+       "seen": 26
+      },
+      "calls": 4,
+      "fetched": 34,
+      "new": 2
+     }
+    },
+    "id": "20261228T115231Z-6d4654",
+    "new_posts": 12,
+    "started_at": "2026-12-28T20:52:31+09:00",
+    "used": 13
    }
   ]
  },
