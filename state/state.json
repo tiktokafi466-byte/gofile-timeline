@@ -1000,13 +1000,13 @@
    },
    "IQusdn": {
     "crawled_at": "2026-12-27T19:56:00+09:00",
-    "feed_posts": 158,
+    "feed_posts": 163,
     "pages": 25,
     "status": "done"
    },
    "Iceiwsv": {
     "crawled_at": "2026-12-28T02:56:44+09:00",
-    "feed_posts": 4,
+    "feed_posts": 6,
     "pages": 12,
     "status": "done"
    },
@@ -1018,7 +1018,7 @@
    },
    "Icezh3t": {
     "crawled_at": "2026-12-27T19:56:00+09:00",
-    "feed_posts": 28,
+    "feed_posts": 29,
     "pages": 25,
     "status": "done"
    },
@@ -1150,7 +1150,7 @@
    },
    "JodiJohnso43293": {
     "crawled_at": "2026-12-28T09:54:40+09:00",
-    "feed_posts": 1,
+    "feed_posts": 2,
     "pages": 6,
     "status": "done"
    },
@@ -1960,7 +1960,7 @@
    },
    "StartingFromZER": {
     "crawled_at": "2026-12-29T00:00:48+09:00",
-    "feed_posts": 1,
+    "feed_posts": 2,
     "pages": 2,
     "status": "done"
    },
@@ -5282,6 +5282,12 @@
     "pages": 5,
     "status": "done"
    },
+   "tengaTouitsu001": {
+    "crawled_at": "2026-12-29T09:00:21+09:00",
+    "feed_posts": 2,
+    "pages": 2,
+    "status": "done"
+   },
    "the_amotinao": {
     "crawled_at": "2026-12-27T20:58:40+09:00",
     "feed_posts": 9,
@@ -5708,17 +5714,18 @@
   "history": {
    "2026-12-25": 22,
    "2026-12-26": 5,
-   "2026-12-27": 360
+   "2026-12-27": 360,
+   "2026-12-28": 347
   },
   "observed_at": null,
   "reads_left_minute": null,
   "reads_left_today": null,
-  "used": 347,
-  "utc_day": "2026-12-28"
+  "used": 13,
+  "utc_day": "2026-12-29"
  },
  "errors": [],
  "excluded_counts": {
-  "foreign": 347,
+  "foreign": 348,
   "friend": 92,
   "minor": 40,
   "nonconsent": 0,
@@ -5740,25 +5747,25 @@
  "pending": {},
  "run": {
   "account_calls": 2,
-  "allowance": 26,
+  "allowance": 13,
   "by_source": {
    "account": {
     "actions": {
-     "feed": 1
+     "feed": 2
     },
     "calls": 2,
-    "fetched": 1,
-    "new": 0
+    "fetched": 2,
+    "new": 1
    },
    "latest": {
     "actions": {
-     "excluded": 4,
-     "feed": 41,
-     "seen": 66
+     "excluded": 1,
+     "feed": 50,
+     "seen": 65
     },
     "calls": 6,
-    "fetched": 111,
-    "new": 1
+    "fetched": 116,
+    "new": 11
    },
    "timeline": {
     "actions": {},
@@ -5768,23 +5775,22 @@
    },
    "top": {
     "actions": {
-     "excluded": 3,
-     "feed": 10,
+     "feed": 9,
      "seen": 26
     },
     "calls": 4,
-    "fetched": 39,
+    "fetched": 35,
     "new": 0
    }
   },
   "closed": true,
-  "id": "20261228T225121Z-f41d8a",
+  "id": "20261228T235952Z-093699",
   "latest_done": true,
   "latest_pages": 6,
-  "new_posts": 1,
+  "new_posts": 12,
   "pages": 1,
   "round": 8,
-  "started_at": "2026-12-29T07:51:21+09:00",
+  "started_at": "2026-12-29T08:59:52+09:00",
   "sweep_newest_id": "2137442172031160551",
   "timeline_done": true,
   "top_done": true,
@@ -5793,10 +5799,10 @@
  },
  "search": {
   "latest": {
-   "newest_id": "2137682573467713984",
+   "newest_id": "2137698370491928645",
    "pagination_token": null,
-   "since_id": "2137682573467713984",
-   "sweep_newest_id": "2137682573467713984"
+   "since_id": "2137698370491928645",
+   "sweep_newest_id": "2137698370491928645"
   },
   "top": {
    "pagination_token": null
@@ -5804,12 +5810,6 @@
  },
  "stats": {
   "runs": [
-   {
-    "id": "20261225T235352Z-08f1a9",
-    "new_posts": 0,
-    "started_at": "2026-12-26T08:53:52+09:00",
-    "used": 1
-   },
    {
     "id": "20261226T005914Z-28d456",
     "new_posts": 0,
@@ -7616,6 +7616,47 @@
     "id": "20261228T225121Z-f41d8a",
     "new_posts": 1,
     "started_at": "2026-12-29T07:51:21+09:00",
+    "used": 13
+   },
+   {
+    "by_source": {
+     "account": {
+      "actions": {
+       "feed": 2
+      },
+      "calls": 2,
+      "fetched": 2,
+      "new": 1
+     },
+     "latest": {
+      "actions": {
+       "excluded": 1,
+       "feed": 50,
+       "seen": 65
+      },
+      "calls": 6,
+      "fetched": 116,
+      "new": 11
+     },
+     "timeline": {
+      "actions": {},
+      "calls": 1,
+      "fetched": 0,
+      "new": 0
+     },
+     "top": {
+      "actions": {
+       "feed": 9,
+       "seen": 26
+      },
+      "calls": 4,
+      "fetched": 35,
+      "new": 0
+     }
+    },
+    "id": "20261228T235952Z-093699",
+    "new_posts": 12,
+    "started_at": "2026-12-29T08:59:52+09:00",
     "used": 13
    }
   ]
